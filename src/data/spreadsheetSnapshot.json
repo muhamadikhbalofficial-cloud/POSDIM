@@ -1,0 +1,8328 @@
+{
+  "spreadsheetId": "1Hnc9TZZ3zZp7qzIZxxpPknbtmUqOOYbfymW-No0H8SM",
+  "fetchedAt": "2026-12-09T01:31:00+07:00",
+  "guruSheet": [
+    {
+      "no": "1",
+      "nama": "Ismiatin Nisa",
+      "jamReal": 37,
+      "jamDapodik": 30,
+      "meminjamkan": "MTK Wajib XII-1.1 (4 Jam), XII-1.2 (4 Jam), XII-1.3 (4 Jam)",
+      "menerima": "Deby (Dapat XII-1.1) & Taruna (Dapat XII-1.2, 1.3)",
+      "keterangan": "Deby & Taruna memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "2",
+      "nama": "Racheliana Gani",
+      "jamReal": 36,
+      "jamDapodik": 24,
+      "meminjamkan": "MTK Wajib XII-2.1 (4 Jam), XII-2.2 (4 Jam), XII-4.3 (4 Jam)",
+      "menerima": "Deby (Dapat XII-2.1) & Taruna (Dapat XII-2.2, 4.3)",
+      "keterangan": "Deby & Taruna memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "3",
+      "nama": "Siti Hilallia",
+      "jamReal": 30,
+      "jamDapodik": 25,
+      "meminjamkan": "MTK TL XII-2.3 (5 Jam)",
+      "menerima": "Ismiatin Nisa",
+      "keterangan": "Ismiatin Nisa meminjamkan jamnya ke Deby & Taruna, sehingga butuh tambahan agar jamnya tetap memenuhi 24 Jam."
+    },
+    {
+      "no": "4",
+      "nama": "Deby Kusuma",
+      "jamReal": 28,
+      "jamDapodik": 36,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Ismiatin (XII-1.1) & Racheliana (XII-2.1)",
+      "keterangan": "Deby & Taruna memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "5",
+      "nama": "Taruna",
+      "jamReal": 24,
+      "jamDapodik": 36,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Ismiatin (XII-1.2, 1.3) & Racheliana (XII-2.2, 4.3)",
+      "keterangan": "Sebagai langkah antisipasi apabila jam mengajar Maya di kelas XI tidak terbaca linier oleh sistem Info GTK, ditambahkan jam mengajar Rachma di kelas XII agar total menjadi 24 jam, dihitung bersama dengan jam mengajar Maya di kelas X."
+    },
+    {
+      "no": "6",
+      "nama": "Maya Novita",
+      "jamReal": 30,
+      "jamDapodik": 34,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Rachmawati (XII-1.1)",
+      "keterangan": "Sebagai langkah antisipasi apabila jam mengajar Maya di kelas XI tidak terbaca linier oleh sistem Info GTK, ditambahkan jam mengajar Rachma di kelas XII agar total menjadi 24 jam, dihitung bersama dengan jam mengajar Maya di kelas X."
+    },
+    {
+      "no": "7",
+      "nama": "Rachmawati",
+      "jamReal": 32,
+      "jamDapodik": 28,
+      "meminjamkan": "Pancasila XII-1.1 (2 Jam)",
+      "menerima": "Maya Novita",
+      "keterangan": "Sebagai langkah antisipasi apabila terdapat jam mengajar Noor yang tidak terbaca linier oleh sistem Info GTK, ditambahkan jam mengajar Anggi di kelas XI-4.1 agar total jam mengajar tidak tepat 25 jam."
+    },
+    {
+      "no": "8",
+      "nama": "Noor Wijayanti",
+      "jamReal": 25,
+      "jamDapodik": 30,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari M. Ramdani (XI-4.1)",
+      "keterangan": "Sebagai langkah antisipasi apabila terdapat jam mengajar Noor yang tidak terbaca linier oleh sistem Info GTK, ditambahkan jam mengajar Anggi di kelas XI-4.1 agar total jam mengajar tidak tepat 25 jam."
+    },
+    {
+      "no": "9",
+      "nama": "M. Ramdani",
+      "jamReal": 34,
+      "jamDapodik": 24,
+      "meminjamkan": "B. Inggris TL XI-4.1 (5 Jam)",
+      "menerima": "Noor Wijayanti",
+      "keterangan": "Sebagai langkah antisipasi apabila terdapat jam mengajar Noor yang tidak terbaca linier oleh sistem Info GTK, ditambahkan jam mengajar Anggi di kelas XI-4.1 agar total jam mengajar tidak tepat 25 jam."
+    },
+    {
+      "no": "10",
+      "nama": "Achmad Sofiyan",
+      "jamReal": 25,
+      "jamDapodik": 23,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Khoirunnisa (X-11)",
+      "keterangan": "Kehilangan jam mengajar di kelas XI-4.2 akibat penghapusan rombel. Sebagai gantinya, ditambahkan tugas sebagai Pembina Pramuka Putra (2 jam) dan Wali Kelas XI-1.3 (2jam) untuk memenuhi kebutuhan 24 jam."
+    },
+    {
+      "no": "11",
+      "nama": "Khoirunnisa",
+      "jamReal": 24,
+      "jamDapodik": 24,
+      "meminjamkan": "Sejarah X-11 (3 Jam)",
+      "menerima": "Achmad Sofiyan",
+      "keterangan": "memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "12",
+      "nama": "Siti Khaerunnisa",
+      "jamReal": 27,
+      "jamDapodik": 33,
+      "meminjamkan": "Cambridge XII-2.2 (3 Jam), XII-2.3 (3 Jam), XII-3.2 (3 Jam)",
+      "menerima": "Evi Ayu Pandari",
+      "keterangan": "memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "13",
+      "nama": "Evi Ayu Pandari",
+      "jamReal": 30,
+      "jamDapodik": 39,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Siti Khaerunnisa (XII-2.2, 2.3, 3.2)",
+      "keterangan": "memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "14",
+      "nama": "Diar Kusumawati",
+      "jamReal": 30,
+      "jamDapodik": 25,
+      "meminjamkan": "Biologi XII-2.3 (5 Jam)",
+      "menerima": "Riska Purnamasari",
+      "keterangan": "Riska seharusnya tidak perlu meminjam jam mengajar Diar karena kelas XI-2.2 sudah dikembalikan. Namun, saya khawatir apabila jam tersebut dikembalikan kepada Diar, sistem Info GTK akan melakukan perhitungan ulang. Oleh karena itu, peminjaman jam tersebut tetap dipertahankan."
+    },
+    {
+      "no": "15",
+      "nama": "Riska Purnamasari",
+      "jamReal": 25,
+      "jamDapodik": 30,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Diar (XII-2.3)",
+      "keterangan": "Riska seharusnya tidak perlu meminjam jam mengajar Diar karena kelas XI-2.2 sudah dikembalikan. Namun, saya khawatir apabila jam tersebut dikembalikan kepada Diar, sistem Info GTK akan melakukan perhitungan ulang. Oleh karena itu, peminjaman jam tersebut tetap dipertahankan."
+    },
+    {
+      "no": "16",
+      "nama": "Suryo Agung",
+      "jamReal": 33,
+      "jamDapodik": 36,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Putri Zahrina (X-9)",
+      "keterangan": "memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "17",
+      "nama": "Putri Zahrina",
+      "jamReal": 30,
+      "jamDapodik": 27,
+      "meminjamkan": "PJOK X-9 (3 Jam)",
+      "menerima": "Suryo Agung",
+      "keterangan": "memerlukan tambahan jam karena jam mengajar di kelas XI terbaca tidak linier oleh sistem Info GTK."
+    },
+    {
+      "no": "18",
+      "nama": "Febry Aryanto",
+      "jamReal": 31,
+      "jamDapodik": 42,
+      "meminjamkan": "-",
+      "menerima": "Menerima dari Abul Kchair (Koding X-1, X-5, X-6, X-7 & Inf XI-1.3) dan tugas tambahan wakil bid. kurikulum dari pak sofyan",
+      "keterangan": "Hanya mata pelajaran Koding yang linier dengan gelar dan sertifikat PPG Pak Febry."
+    },
+    {
+      "no": "19",
+      "nama": "Abul Kchair",
+      "jamReal": 35,
+      "jamDapodik": 24,
+      "meminjamkan": "Koding X-1 (2 Jam), X-5 (2), X-6 (2), X-7 (2) & Informatika XI-1.3 (5 Jam)",
+      "menerima": "Febry Aryanto",
+      "keterangan": "Hanya mata pelajaran Koding yang linier dengan gelar dan sertifikat PPG Febry."
+    },
+    {
+      "no": "20",
+      "nama": "Suci Sukmawati",
+      "jamReal": 24,
+      "jamDapodik": 28,
+      "meminjamkan": "-",
+      "menerima": "-",
+      "keterangan": "Menerima Kelas Baru X-11"
+    }
+  ],
+  "studentsReal": [
+    {
+      "nama": "Abimanyu Ilham Al Ghifari",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Acilla Daniya",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Adhyra Gianza Surandaru",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Adrinald Perdana Anggoro",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Agra Firaz Hukama",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Alanna Meyda Shafira Harman",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Alano Abyan Indrawan",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Aleesya Dania Nurmazati",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Alvaro Radika Permadi",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Alvino Raqilla Satya",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Ariya Candra Sasrabahu",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Bianca Raquella Alyneea",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Bryan Adika Putra Brata",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Caroline Febiola Zulfian-Deddy",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Emran Zaiden Maziz",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Fabio Muhammad Aradhana",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Fayyaza Mahestri Ahsani",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Jihan Adiva Lingga",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Kanz Arfa Rakillah Rachman",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Keandra Shagufta Shaql",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Kikis Nayla Fakhira",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Masagus Mohammad Rasya Arafie",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Miracle Aurora Putri Damawan",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Muhammad Addin Salfian",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Muhammad Kenzie Satrio Poernomo",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Muhammad Prabu Satria Syahputra",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Muhammad Yusuf Keiichi",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Nabil Adiva Zachary",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Nadine Aisha Putri Damanik",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Nasya Salwaa Bilqisa",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Naurah Zahwa Whardani",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Nikishabella Ataya Kusuma",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Raden Althaf Rameero Andry",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Rayyi Rean Firdaus",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Salsabila Nurul Waliya Shadik",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Syarifah Jasmine Noor Habsyiyah",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Zafira Azzahra",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Zarathustra Hans Christian Biller Noor Harahap",
+      "kelasReal": "X-1"
+    },
+    {
+      "nama": "Almaureenzha Laudya Revana Husain",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Alya Calestra Adara",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Andi Richard Lavrendi",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Annafi Mulia Najma",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Annisya Permata Zhafira",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Ariqa Azkadina Krishnadi",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Arivvanda Dirham Ismoyo",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Arziki Razel Alfatih",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Asharani Alika Yudha",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Axel Kendra Ananda Cheskha Prabudi",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Azzalea Hanania Noerdi",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Calya Khansa Izdihaar",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Dewi Cynthia Sarashadi",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Dhira Callista Larasati",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Fabio Wira Putra",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Genovian Theodore Putra Saribunga",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Ghibran Nufail Ramadhan",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Jazleen Shafia Shezan",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Kalysta Putri Prihananto",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Kanaya Naomi Syahika",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Keanu Fadillah Putra Laksamana",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Marsya Cecylia Andretti",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Maulana Abhisenna Abrar",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Mishaelle Ramadhisa Nugraha",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Muhammad Raditya Asyraf",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Muhammad Rakha",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Nevan Aldriano Irawan",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Putu Anjani Dewi Manikmas",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Rafa Radhitya Putra Fitrianto",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Ramadavian Wiraditya",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Rayner Fadhilah Jayawardhana Satriaputra",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Revan Alif Winarto",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Rifat Gilang Ramadhan",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Rizky Naufal Zuhdi",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Shaffia Salma Andani",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Syakilah Alifa Ladina",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Zhafira Putri Rizal",
+      "kelasReal": "X-2"
+    },
+    {
+      "nama": "Aaleyah Hasunah Feetra",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Agifan Ezra Alfarizi",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Andra Wardhana Satoto",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Aqilah Nadhira Burhan",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Athifa Putri Ramadhani",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Aulia Rahma Ratu Eralita",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Axel Alvaro Adrian",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Bianca Arabella Ariez",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Calista Arzeta Fahreza",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Desak Putu Ayumas Pradnyani",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Florence Ruth Yohanna Lumban Tobing",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Gavin Alhambra Noor",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Janeeta Amira Wibisono",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Kaila Destianto",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Khadijah Felicita Nubia",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Khalif Umar Muhammad Yuwantoro",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Muhammad Hanif Prasetyo",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Muhammad Rayhan Keandra Pramudya",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Muhammad Rizqi Okto Khuzahin",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Mutiara Sere Alethea Gultom",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Nabil Ghaisan Syailendra",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Najid Mirza Ukail",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Nasywa Sabila",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Naufal Fattah Arkana",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Naziha Gricelle Rahman",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Queen Az Zahra Lakshmi",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Rafa Brian Alano",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Raffasya Paramayoga Rudiyatno",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Rania Sakyabella Setiyono",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Rasya Aqilla Ilham Singgih",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Raynard Fahrezi Andrian",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Reandra Rafa Riandly",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Salih Amani Huwaidi",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Satria Kinayungan",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Syakira Isma Rusfansyah",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Yiesha Indira Khalfani Budiawan",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Zhafira Kansa Pranoto",
+      "kelasReal": "X-3"
+    },
+    {
+      "nama": "Adelio Dasya Habibie",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Adinda Syaqilla Felicia",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Ahmad Eza Al Khilani Rizal",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Aisha Alifah Fitiya Rizky",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Alfarrel Yusuf Priyanto",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Ameera Hafeeza Ilhami",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Amira Nugraheni Itsnaini",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Ananda Faisal",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Ardhiarizky Putra Ramadhan",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Bara Arkantara",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Bianca Zara Adifa Putri",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Clara Tsabitah",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Dastan Labib Ayuri",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Denaya Syifania Puteri",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Dzaki Ambadar Faidlurrahman",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Evan Dave Pradipta",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Franz Bagas Akbar Mokodompit",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Jason Antonio Aer",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Jenar Garuda Maheswara",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Kalila Adiva",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Kembara Almuttaqi",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Khanza Ahlika Winona",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Malika Janeeta Cellestyn",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Mirza Adzka Reza",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Nikita Lovely Silitonga",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Pasha Micha Raheel",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Prabu Pengkuh Kiandharu",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Rain Kiyoshi Azzavazkia",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Rinata Aluinda Prabowo",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Ristya Anindita Raissa",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Rizky Aryaputra",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Salsabila Aqila Husna",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Sekar Andrianne Prasista",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Shogy Movsol Alkhatiry",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Soraya Hanah Medina",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Syaviandista Agnita Maharani",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Zelia Putri Jeranda",
+      "kelasReal": "X-4"
+    },
+    {
+      "nama": "Aiko Hasyana Putri",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Alesha Maha Nayma",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Alikha Filzana Sidqi Wiguna",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Arkaan Asytar Pramono",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Arkaan Faeyza Andhanis",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Arsitha Maharani Aulia Arsanto",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Artisha Putri Garibaldi",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Arya Yudistira Sugiarto",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Asyifa Khairunnisa",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Athaya Zalica Humaira",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Azka Rayhano Dwiguna",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Bagas Adinata Putratama",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Bassam Surya Alexander",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Bazza Qiran Althafurrochim Budiman",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Btari Arum Pratiwi",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Chaerani Ramadhania",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Fatisha Sabila Setiawan",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Ghifary Gibran Farizki Hasyim",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Gilang Alexander Bisara Toding",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Haidar Ibrahim",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Kaelie Alinaiya Almeera Rahman",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Kaizan Zhafif Abdullah",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Kalandra Avicenna Zaisya",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Keyra Farah Dhilla Sahap",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Khanza Syaqilla Putri Ichsan",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Maria Acintya Pelita Zabrina",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Marsya Nadhira",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Muhammad Zidan Hardianto",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Najla Keisha Andina",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Najwania Nachita Putri",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Quintama Amindary Putra",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Raffasya Adam",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Ravka Narindra Panuluh",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Rayyan Parsa Fazeli",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Shaquilla Nadya Gunawan",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Syahrezade Rania Nurfiandy",
+      "kelasReal": "X-5"
+    },
+    {
+      "nama": "Abdul Aziz Zainsty",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Adzra Ameliya Aziza",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Alya Izzati Kamila",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Ar Raya Putra Kurniawan",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Athallah Zhafiro Amir",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Azzamy Azhar Subagya",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Carissa Febriyanty",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Diajeng Ayana Senoaji",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Dinara Adani Putri",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Elvinecha",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Eshal Viollet Azalea",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Evan Brando Haryanto",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Faris Rashif Baihaqi",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Gagah Haqqani Ahmad",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Geliebt Nurdzikri Azzahra",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Hafidz Rambah Alfaizy",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Humaira",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Justin Rayndra Halim",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Kania Maharani Manik",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Kenzo Dairi Manulang",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Keysha Azra Batrisya",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Kian Navrijono Irawan",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Lauren Rotua Cristine",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "M. Sakti Khairullah",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Manda Hanifah Dayu",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Michelle Patricia Saragih",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Muhaizin Irsyad",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Muhammad Ben Ardhana",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Muhammad Keandra Azka Veda",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Muhammad Salman Alfaridzi",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Nabila Ayu Pratiwi Aryansyah",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Rayya Salma Priandayu",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Reiner Immanuel Simanjuntak",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Setiyana Roka Al Ghani",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Shanaya Athfa Adyadena",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Shofi Chalisa",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Sulthan Kynan Radiansah",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Zidane Putra Pratama",
+      "kelasReal": "X-6"
+    },
+    {
+      "nama": "Adelio Aflah Khalilah",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Adhitya Raffael Sasmita",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Aisyah Fatiqa Kejora",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Ameera Batrisya Sambodo",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Arasel Fiica Nababan",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Arkana Sulthan Arrafi",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Asyra Chairin Nafisa",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Athif Fathin Musthafa",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Azaria Wafa Alana Putri Santospeta",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Bimo Prasetyo Adji",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Callista Zivanna Andrelia",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Clarisa Jovita Hidayat",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Erlinda Harsanti Ashadewi",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Hafiez Alvaro Manurung",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Janeeta Rizqin Rifaya",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Janitra Kaia Queena Luwindra",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Joy Alexandra Hasibuan",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Kalila Kananya Kazigin",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Muhammad Arun Achyaruman",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Muhammad Athallah Fadhil Ihsan",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Muhammad Hilal Al Hanafi",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Muhammad Irfan",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Nadhifa Emiria Ekaputri",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Naira Ramiza Maheswari",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Naomi Marcia Simanjuntak",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Naufal Raditya",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Orlando Omar Orandito",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Qonita Elya Mikaila",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Ratan Rafasya Irawan",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Rayyan Riziq Hibatullah",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Reiko Asyuramecca Ajeng Prasadi",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Sabria Chifillia Adelie",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Sebastian Cikal Ramadhan",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Teuku Raffasya Farras Al Zavier",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Williansyah Rahman Wardhana",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Xaviera Ziva",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Zaila Cinde Jabulani",
+      "kelasReal": "X-7"
+    },
+    {
+      "nama": "Achmad Tafftaulany Putra Ramda Siregar",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Afiqa Zahia Putri Mahmudi",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Akmal Zaky Perdana",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Aksa Draky Yunus",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Almira Shafa Khairunnisa",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Anak Agung Kenzie Devdan",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Andhom Binar Swastiko",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Anggieta Aurensha Purnama Dewi",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Anggita Citra Prameswari",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Arghi Athallah Gunawan",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Arya Pratama Susena",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Cleo Queenza Ananda Wibowo",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Faradiba Khansa Khairani Andaba",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Fatih Perwira Negara",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Gwen Shaquila Indra",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Haura Farras Nailah",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Joel Hosea Emmanuel",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Kai Halona Aquene",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Ketut Ayu Kaniiya Mahavaara",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Kirana Aurellya Hapsari",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Muhamad Bintang Arifiansah",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Muhammad Fariz Almudya",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Muhammad Kelvin Rizky Rahadi",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Muhammad Khaizuran Arli",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Muhammad Ricky Hartanto",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Muhammad Riffat Raihan",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Nadyla Khairiyah Mahardi",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Nariko Alvino Amadeo Lumban Gaol",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Peto Hanief",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Prabu Alief Putra Mundari",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Raisazam Fajri Putera Harninto",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Salwa Shafariani",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Syifa Putri Ramadhani",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Vega Dwi Kanaya",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Zahra Sabrina Devania",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Zeva Annisa Haning",
+      "kelasReal": "X-8"
+    },
+    {
+      "nama": "Abrizam Rizqi Ramadhan",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Adeeva Fawza Serafina Myiesha",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Adisa Ophelia Putri",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Alfarizy Hakim Lubis",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Banggas Lumban Raja",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Cahaya Komalasari Oktaviani",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Dielza Aleftina Siswanto",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Dilivio Frans Angelo Manopo",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Faiha Keisha Alia Setiawan",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Fatah Arzaq Rabbani",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Fayaaz Rizqullah Nugroho",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Gwyncielo Nawaz Islami Tjahyo",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Hisyam Alamsyah",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Irzan Rustandi Sudrajat",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Kayla Nuralifah Irfangi Putri",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Kent Alvesya Fabian",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Kezia Evelyna Putri Santoso",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Kirgy Ibrahim",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Laticia Michella Radjagukguk",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Lethisyandhyra Zulchanaya Pradhana",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Marsya Aisha Putri Utomo",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Marvelin Amalia",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Maulana Raafiki Widartono",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Muhammad Attaya Yorsha Leksono",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Muhammad Fadli Rafi",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Muhammad Firmansyah Dwi Prasetyo",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Nasser Abdul Bari Alkatiri",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Nuha Fauzan",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Nurmala Citra Nora",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Pasha Pastya Pastika",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Queenza Putri Yefnita",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Rengganis Maheswari Kinara Anlay",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Robbiansyah Permono",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Shafira Syafitunazar",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Shafwan Veto Arifin",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Sulthan Divi Wirasana",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "William Gonzalves Siray",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Zahwa Erina Mahabba",
+      "kelasReal": "X-9"
+    },
+    {
+      "nama": "Abyasha Danendra Daanish Hermawan",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Ahza Farannisa Fayyadh Himawan",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Alfarisi Ridwan Firdaus",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Alia Zahwa Humairah",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Ardianti Sava Rania",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Aufa Anugrah Adibakrie",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Aurick Rachman Tsaqifaurick",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Azka Feiyza Pranoto",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Azzam Harith Alfarizi",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Dizka Ayu Ramadhani",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Fawwaz Rizqullah Nugroho",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Filia Ransi Qurratuaini",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Hammam Khairy",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Iqbal Farhan",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Istvan Yudhistira Hanif",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Isyraq Aidil Rialvi",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Kanaya Rizkita Azrila",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Khirani Putri Larasati",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Lovely Ittaqi Tafuuzi Zulkarnaen",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "M. Fahd",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Marsha Bernita Santosa",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Najib Mirza Ukail",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Nayla Auliatul Maula",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Naysilla Junita Andini",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Nick Habile Fauz",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Nina Khoirunisa",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Nuha Ni’Amun Syafa Nafi’Ah",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Pramudya Avicena",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Rafa Zafirei Iskandar",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Rafael Keano Velsa",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Raya Az Zahra Prawira Putri",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Regina Alyssa Putri",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Rifqi Falah Ramadhan",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Salsabiil",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Tanaya Alifiya Zanitha",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Tisha Calistha Ardhiyan",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Zainab",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Zharifah Azalia Anintya",
+      "kelasReal": "X-10"
+    },
+    {
+      "nama": "Aditya Darren Krisna Bekti",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Ammar Habibi Putra Arief",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Ananta Fidi Hikmawan",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Anezka Freata Orvali",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Aryasetya Taruna Awan Fahreza",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Bagas Farindra Sasongko",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Bonaventura Julian Ravindra",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Deffin Nulvaldi",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Fadhil Evan Bhagaskara",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Farelsyah Riyu",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Farrel Ali Ma'ruf",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Fiorenza Nufail Dhuhri",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Ghana Mukti Ananda Arief",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Harraz Syahmi Ridwan",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Harvey Trisetyo Wijaya",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Kaisya Humaira Rafif",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Kanaya Rizkika Novrianti",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Keanu Marvin Wahyudi",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Keira Hasna Humaira",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Kennard Oloan Simanjuntak",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Khairun Al Qodr",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Muhammad Denzel Aldiva",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Muhammad Izzat Taufiq",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Muhammad Khenzie Viratama",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Muhammad Vallianzi Ismaeel Hutama",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Nayla Zahirah Ramadhani",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Panji Yudha Setyawan",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Raden Denanta Alzahran Kusuma",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Rezhan Precious Ziya",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Riffat Nabhan",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Saldude Rolinjano",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Tubagus Ghaly Rabbani Permana",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Wiradhika Yusuf Putranto",
+      "kelasReal": "XI-1.1"
+    },
+    {
+      "nama": "Abyan Shidqi Assyamil",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Abyaz Fazli",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Algrif Keane Hendrata",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Almira Ramadhina Adriani",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Andra Narayan Utama Nasution",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Arkharizi Ardiano",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Athar Rasheesa Akbar Yaman",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Attha Syauqi Akifur Rahman",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Bagas Dwima Rizky Aditya",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Baiq Chesa Alifia",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Christopher Hagai Melvinto Siahaan",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Elgan Dhika Zhafran",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Fadhil Falihkiansyah Alvaro",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Faris Andanu Putra",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Galang Falah Akbar",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Gendis Sasikirana",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Gilang Eka Nugroho",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Indra Satria Widigdo",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Kayla Andrea Liong",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Ken Sahasika Maheswara",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Marciano Rogabe Salomo Hutasoit",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Melodila Princessa Abel",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Mikhael Adrian Firmansyah",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Muhammad Naufal Zuhdi",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Muhammad Rafa Ubaydillah Zahari",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Nala Naufalun Nabil",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Nathan Gafvann Gaddie",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Rachel Putri Subagio",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Rafly Naufal Putra",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Reisya Chandani Almas",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Rezvan Ken Auliya",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Samuel Syalom Washington Sitompul",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Yoiko Rezki Saputra",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Rakha Khairon Maulana",
+      "kelasReal": "XI-1.2"
+    },
+    {
+      "nama": "Adelio Kenzie Hermawan",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Ardhi Surya Wijaya",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Athallah Hamdani Thamrin",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Beby Larasati Silga Hariyadi",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Bima Saputra",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Daffarel Raqilla Armansyah",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Erland Aviawan",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Ganang Rayyan Saputra",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Haidar Aryasatya Hermanto",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Hanin Nisrina Ayu",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Ida Bagus Gede Agung Dipaning Rat",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Kayla Putri Alfiana",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Kevin Narendra Utomo",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Khumaira El Milany Firdiaranti",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Mirza Ardhyka Putra",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Mohammad Riazmarami Razak",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Mufti Cahya Danadyaksa",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Muhammad Bima Sakti",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Muhammad Darel Rehan Saputra",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Muhammad Fathan",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Muhammad Fazle Satria Ardhiwinata",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Muhammad Ramadhani Wowor",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Muhammad Rizqi Akmal Wijayanto",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Nadya Rayi Humaira",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Raddin Panji Berlian",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Raden Roro Raisa Nabila",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Rafa Attaulah Faiq",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Ramzi Dwi Putra",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Ridza Dharma Putra",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Savierro Alden Athalla",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Xandereno Robaldi",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Zafran Hakam",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Made Nararya Rudhya Bhaswara",
+      "kelasReal": "XI-1.3"
+    },
+    {
+      "nama": "Adinda Jelita Putrimardjono",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Affan Faza Addin",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Almira Az Zahra Setiawan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Annadif Nurman Razzan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Annida Qadri'ah Nur Rahmah",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Aqela Tantiana Poetriwan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Areta Fredelin Suryapati",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Cherry Mirza Setiawan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Fyhanzo Orva Sparta",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Keiko Caesarea Kayana",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Keisha Belinda Almahyra Setiawan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Kikan Aurelia",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Michiko Paphio Violacea",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Muhammad Haidar Arfa",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Myelin Putri Utomo",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Nadia Calista Ramadhani Irwan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Nathasya Zhafirah Putri Gunawan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Panggih Dwi Abimanyu",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Rafifah Putri Masyhuri",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Raisha Kayana Andriansyah",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Rizhany Destin Ashadiya",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Rubia Tiara Diffa Advani",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Syeh Qithfi Nurkhaira",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Vania Raisha Aurelia",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Yasmine Putri Satyawan",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Zahwa Ayudia Kirana",
+      "kelasReal": "XI-2.1"
+    },
+    {
+      "nama": "Almira Putri Wardhani",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Amira Nasywa Rahmadini",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Arya Erland Firthra Irawan",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Athira Aisha Wardhatunnisa",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Azzahra Nur Saffanah",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Chesta Naufal Ardana",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Diajeng Sagitta Anabela",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Ilmira Juliana Futari",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Kanaya Rinjani Sayyidana Fary",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Kayla Selicia Nainggolan",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Keisah Farna Putri",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Maliqa Mutiah Martha",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Malka Azka Nararya",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Mikaila Audi Nugroho",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Muhammad Dzakie Kayzan",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Nadya Ayu Lestari",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Naureen Rizwana Faizia Putri",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Qoys Hidayaturrahim",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Raditya Yusuf Noor Fikri",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Raffaeyza Fathi Putranto",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Raihana Afifah Salwa",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Rakha Dwi Pratama",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Syaira Mahsa Putrie",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Muhammad Athallah Harlyansyah",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "M. Ubaidillah",
+      "kelasReal": "XI-2.2"
+    },
+    {
+      "nama": "Abiyy Yudhistira Pangaji",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Aira Paramitha Putri",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Athalia Cinta Anggrainy",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Berriel Asha Varetha",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Damar Andika Wijaya",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Dastan Raditya Ganendra",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Elena Chelsea Farras Azarine",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Fachry Achmad Ramadhan",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Gerrard Samuel Paulus",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Ibra Ismail",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Jeremy Kenneth Yuwono",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Lintang Anindya Prameswari",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Made Ivander Cahyaravindra Atradjap",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Marlen Putra Kaira",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Mohamad Faddirahman Yasri",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Muhammad Fathir Al Jabbar",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Nararya Aufa Paramudya",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Naufal Khairi Syarif",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Nayyara Azzahra",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Prastyo Wibisono Hadi",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Raden Mas Vladimir Saladin Mahanani",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Raditya Rizky Anandito",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Raisya Rizky Almira",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Rakha Naufal Zuhdi",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Revalina Fadillah",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Rheffan Izza Al Librizan",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Syahnindra Afryan",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Toga Pandapotan Napitupulu",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Verizky Rallyant",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Zaidan Muzakki Nugroho",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Zulabiyan Athala Lubis",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Habibi Nuril Zulkarnain",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Banyu Bening",
+      "kelasReal": "XI-3.1"
+    },
+    {
+      "nama": "Alexa Thufaila Jasmine",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Ali Ridho",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Alvaro Tsaqief Kusuma",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Aprilia Nur Rahma",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Arum Kesumah Ayu",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Athar Afa Alvaro",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Ayumi Faza Azkya",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Darrel Herjuno Azka",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Egi Saeful Fahri",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Evan Sadina Farizqi",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Faruq Danish Prasetyo",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Hilman Malik Radityas",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Ilham Akbar Marliyanto",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Junior Azzam Muazaerullah",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Keisya Maghribi Hasanah",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Khaira Meilisza Mujiono",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Maqhayyoza Malieq Arshavin",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Muhammad Beryl Asyan Baihaqi",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Muhammad Ervan Alvino Umar",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Muhammad Farzan Arif",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Muhammad Rafa Alby Hasan",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Muhammad Romy Alfarizi",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Raden Mas Reyka Pasha Zachary Setiawan",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Radithya Dzikra Mahardika",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Raisah Zakia Anggraini",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Renziro Putra Pratama",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Valdis Ghazy Arkana",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Vani Maulidifa",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Fadlan Farizi Ichsan",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Niswah Afifah",
+      "kelasReal": "XI-3.2"
+    },
+    {
+      "nama": "Afdul Togu Simarmata",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Aiesha Kirana Wisnu",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Akmal Athallah Fajar",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Alia Fathimah Ohoimas",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Allysa Kirana Wibowo",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Andhika Kusuma Jenar",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Arfarikza Emeraldy Hartono",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Aurelia Queensha Simanjuntak",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Ben Mario Khalfani",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Binar Jawzaa Fadhillah",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Chayyira Noer Azahra",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Dhirgham Omar Rashad",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Fiza Ain Nurachman",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Geevarra Aisyah Shasyikirana Sabari",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Ghanisya Emelly Shelby",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Izzu Azzam Hutama Reynald",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Khalila Geiza Syaulan",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Khansa Raisa",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Kristabelle Angelique Meliala",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Luna Zahratusyifa",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Maga Cinta Kinara Graqueena",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Maritza Anindya Emily Azka",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Neysha Narashya Riyandrika",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Oscar Eglansyah Habib",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Qeenara Soeratman",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Quinsha Nirvana Ascarya Prasetyo",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Raden Radya Azka Dinata",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Raditya Adisrafianta Hasainul",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Rifqi Ardiona Fihan Nasution",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Syadza Syamila",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Tahara Aurora Haridsah",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Raditya Bramantyo Hadi",
+      "kelasReal": "XI-4.1"
+    },
+    {
+      "nama": "Agqhtara Alqiadynata",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Alexa Najwa Yunus",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Alifqy Haidar Dwibowo",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Almira Ghina Shafiyah",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Alya Danish Wibisono",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Alycia Puan Ramadhan",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Arghani Rasyad Mufti",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Azka Siddiq Sakti",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Azzahra Naila Khairunnisa",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Baihaqi Ramadhan Ananda Wipayana",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Bryanna Soeratman",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Dafazka Fadillah Timothy Tampubolon",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Demitria Adjani Nugraha",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Denara Zalya Azzam",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Dylan Renville Rizanul",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Dzakiyah Talita Sakhi",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Gelsey El Medina Iswandi",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Ghaisan Nimo Permana",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Gusti Ayu Arum Larasati",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Karan Narendra Pratidhina",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Kayla Adelia Yasmin",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Kayra Ismi Triludya",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Maryam Salma Hana",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Maulana Arkan Ghany Prakoso",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Muhamad Adly Syabsyah",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Muhammad Tegar Ramadhan Sugiarto",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Queens Shyakira Nantampuk Emas Ujung",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Raffasya Nararya Mulholland",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Rainisha Aneila Jatmika",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Rasya Ardian Prananda",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Reigo Navetama Andriansyah",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Reqisha Amanta Putri",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Ruppa Puja Satria Umartono",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Shabrina Aussie Gabriella",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Syarifah Almira Syalwa",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Yujiro Nafhah Pradiesha",
+      "kelasReal": "XI-4.2"
+    },
+    {
+      "nama": "Abdu Fathurridho Fadilla",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Adika Prayata",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Aldo Syamsa Hutama",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Ammar Rasyid Maulana",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Ardana Byantara Ayasa",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Athallah Reyhan",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Callula Aquenna Widjoyo",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Cassandra Naomi Aurellia",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Chiara Queensha Satria",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Denzel Dylan Khulafa Al Rasyidin",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Dzaki Kinan Aissyati",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Indera Prabu Cakra Buana Abdillah",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Kenzie Danendra Prahastoto",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Maula Alvaro Putra Ario Bimo",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Michelle Adeeba Hussein",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Mohammad Arfiansyah Giffari",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Mohammad Fatur Husain",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad El Barie Nabhan Wael",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad Fabian Sakha",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad Fakhry Muzhaffar",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad Ghifaydan Ahkam Hariadi",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad Lana Rummiza Massaro Angkat",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad Nadzif Habibi",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Muhammad Rafi Zaidan Al-Ghazi",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Nabila Kalyani Hapsari",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Nadin Azalia Wibowo",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Nashwa Kirana Arifa",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Nayyara Syawlia Putri Aderica",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Paris Gandatua Reynaldi Nainggolan",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Prayoga Hardana Zulkarnaen",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Rachmadan Irwansyah Putra Lubis",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Razka Rajendra Auliansyah",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Syeiba Bilqis Gunawan",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Vania Nareswari",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Yahya Ramadhi",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Zahratun Fa'iqah",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Zelgie Dwipasha Frederick",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Zhafir Lingga Arkana Siagian",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Nathan Edbert Napitupulu",
+      "kelasReal": "XII-1.1"
+    },
+    {
+      "nama": "Abbygail Shelma Chrystaline",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Adinda Hasna Tharaa",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Arkan Dzaky Fathurrahman",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Arvan Danish Wibowo",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Ataya Afif Adiwitya",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Athalla Putra Fachruzza Nasution",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Azhar Aristo Wisnu",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Azkafiani Nakeisha",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Byanlha Nadhifa Putri Subagio",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Daffa Rajih Pratama",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Danendra Rifat Nazih Mulyanto",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Daniel Darrel Telussa",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Denise Aathifa Laksmana",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Dimas Raziq Ghaisan",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Endra Abiyyu Darmawan",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Evan Nararya Riyandrika",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Fadhiel Avrillian Wibowo",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Faith Sayaddad Chesta Adiwangsa",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Habibie Zufaro Hoke",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Hisyam Zahran Prayudha",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Jasmine Khalila January Adi",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Juvano Pradika Septana",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Kalyani Aulia Anjani",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Klesia Dearni Saragih",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Muhammad Alnino Dhel Fauzi",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Muhammad Arkan",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Muhammad Fadlan Gumay",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Muhammad Fawwaz Syauqi",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Muhammad Kutbi Hasan",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Muhammad Radithya Susanto",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Nabilla Aqilah Putri",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Putri Anindya",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Raditya Putra Pratama",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Ryu Ghazi Pramuji",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Thriven Kevin Hadiwidjoyo",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Tsabitah Baidha Amirah",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Willy Patar Hasiholan Panjaitan",
+      "kelasReal": "XII-1.2"
+    },
+    {
+      "nama": "Achmad Haryawan Ramadhan",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Ajeng Vidya Aretha",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Alfarezel Rizqi Hermawan",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Almaghfirah Ayska Qonita",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Aqilah Rahma Arifina",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Arraihan Putra Kurniawan",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Ascharya Raisha Devitamy",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Bagus Pinuntun Mangkuluhur Wibowo",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Bilqis Octa Navisha",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Btarinatha Arianne Winardi",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Camelia Khumairoh Gunawan",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Chavela Angelica",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Daivaril Teguh Saputra",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Darrion Big Alfarizi Lukman",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Dava Aldino Pratama",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Dimas Nugroho",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Gifarrel Kenzie Athallah",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Gusti Raka Prawira",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Hanif Akbar Alviwar",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "I Gusti Ayu Agung Sri Widyastuti",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Khalesa Putri Nurcahyani",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Marvel Nabihan Putra Istanto",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Mizhael Ezekiel Saranggi",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Mochamad Sulthan Fakhri Athailla Fiagerando",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Mohammad Mifta Airlangga Saputro",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muhamad Caesar Yildizlilar Ismail",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muhammad Arsya Daffaras",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muhammad Faiz Alfarizky",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muhammad Rafi Yudistira",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muhammad Rizky Aryagalang",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muhammad Syahrul Raditya",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Muzzammil Omar Fiqyh",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Ogya Putra Pradipa",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Puan Zahra Daiva Damanik",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Revan Rajendra Wibowo",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Salma Widyadana",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Satya Rakkha Sunarto",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Shakila Rida Dwi Hermawan",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Zafira Hanifah",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "I Komang Davindra Arnavat Wijaya",
+      "kelasReal": "XII-1.3"
+    },
+    {
+      "nama": "Adara Kalila Wicaksono",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Adhitya Rasya Putra Hartanto",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Aidil Hadi Fitrian",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Aisyah Fitri Defrison",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Alifa Nurfianni",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Almaghfira Anargya Aventian",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Amira Anisa Sonnia",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Aniqoh Maulida Mutaqin",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Ardo Ghani Naraya",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Arsyaryarega Wiguna Ramadhan Kusmayadi",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Askana Sakhi",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Belva Nazima Syifa",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Carissa Almira Putri",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Fadhil Febrian",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Faoza Raffa Handayani",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Farah Reihan Andriani",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Farisa Azkiya Kamil",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Kaifa Aisyah Kumala",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Karmelia Shaura Putri",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Keenan Bagaskara Trias",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Kirey Alivielaf Yunouriqolbi",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Margaretha Zefanya Putri Sinaga",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Marvell Dude Harmawan",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Mochammad Mikhael Saffa",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Muh. Fadhil Ghaizan Ramadhani",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Muhammad Alvito Welman Amir",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Muhammad Ibra Kadavi",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Muhammad Zhafran Putra Surachman",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Nadya Mumtaz Asyifa",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Queensa Ajiningtyas Karsadarma",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Quinza Audityaswari",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Raisa Qonita",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Ray Aqila Byan Wahyudi",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Roro Ganthari Kayana Putri",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Saddam Rahardiyan Putra",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Shinta Audilla Purnama",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Syfa Alifiah Agustina",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "William Putra Yoga",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Zelena Olivia Meilani",
+      "kelasReal": "XII-2.1"
+    },
+    {
+      "nama": "Abimanyu Nur Krisna",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Almira Falisha Mashadi",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Archie Kenzie Danendra",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Aryo Rafael Thenofour Siboro",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Athar Fadlin Nugroho",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Aurel Nadhifa Sakhi",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Aurinko Karenza Dirgantara",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Ayra Rizky Oktavia",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Calysta Stephanie Hutagalung",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Dzullfiqar Djayadisastra",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Emelly Elizabeth Rombot",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Francisca Kerensa Kiley Pangaribuan",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Iqlima Ainin Nadhira",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Jerusalem Setia",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Jihan Kirani",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Kaila Almaira",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Kanaya Salsabila Prabandono",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Keisha Athaliya Perdhana",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Kenneth Rafelo Hasanudin",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Kevin Raditya Ardana",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Kezia Berlian Pangaribuan",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Kezia Mezaluna",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Lintang Ayu Maghfira",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "M. Adz Dzikra Altaf",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "M. Khawarizmi Azzaki",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Maheswara Arya Poetra",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Muhamad Fabian Al Fikri",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Muhammad Hilal Abiyu Sahih",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Nadhiifah Farah Syifa",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Nadifina Hayu Adinda Candra Gani",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Naila Salsabila",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Prita Putri Revalina",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Qaisya Zulya Ramadhan",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Queenyta Syahla Halim",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Rasendrya Khastara",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Ratu Camila Adzka",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Rodrigo Natalleon Sondella",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Rumaisha Safira Wahida Gautama",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Shakira Queen Andriani",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Thalita Anindya Priyanto",
+      "kelasReal": "XII-2.2"
+    },
+    {
+      "nama": "Afifah Keysa Divananda",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Ali Hadi",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Alvan Bradley Halim",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Aqiilah Ghalbina",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Arundhati Dhanyakirana",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Crankshafitri Kyla Aktivius",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Danishara Gendis Nurbianto",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Davinda Rainissa Aqila Riswandy",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Davino Zaidan Maulana",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Dena Safira Nawwarah",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Gilang Akbar Nararya",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Hanung Tri Prasetyo",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Kanya Makatilla Rammon",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Keisha Tabita Sakhi",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Khayfa Dyandra Putri",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Lathasha Putri Azdiana",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Muhammad Billy Putera Prasetyo",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Muhammad Faqih Akbar",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Muhammad Fathir Alfakhrizy",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Muhammad Nadhif Ardhani",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Muhammad Raihan Ardenanda",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Muhammad Sulthan Putra Insta",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Nayaka Putra Haryanto",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Nayla Faiha Kamilia Priyanto",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Nayyara Aisya Prawoto",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Putri Rahma Lathifa Pradana",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Quaneisha Haura Zahra Maliqa",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Rafi Gantara Utama",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Raihanah Ghaisha Putri",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Rasya Diputra Anlyka",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Rayyan Arkana Haryadi",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Renata Selvia Putri",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Reyhan Baskara Putra Rayan",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Rinjani Aulia",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Sakinah Fadillah",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Selma Alivia Kirani Putri",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Siti Zahirah",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Teuku Riefqi Zhafran",
+      "kelasReal": "XII-2.3"
+    },
+    {
+      "nama": "Agni Dyarabelle Ajeng Prasadi",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Aisyah Atsilah Azzahra",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Ananda Fariz Rahmansyah",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Cherry Mardhatilla Hassanudin",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Fadhil Muhamad",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Firzia Zulaikha",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Gladys Odelia Dalima Pulung",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Handrian Hafizh Ar Rafi",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Hud Harhara",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Latisha Azka Atifa Baihaki",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Maritza Ramania Audry",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Mohammad Saffa Nuky Saputra",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Muhammad Aahil Raza Nusyirwan",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Muhammad Sahl",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Naura Khalila",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Qonita Zhitauzda Zolda",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rafan Dio Almansyah",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rafarel Ramadana Editya",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rassya Adrey Pratama",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rava Moreno Arimartha",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Risyard Ahmad Wicaksono",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rizqy Putra Athallah",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rob Golden Reyhand",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Rova Adelio Caesar Riby",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Safina Prisa Anindya",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Shafa Aisyah Naafiah",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Yodaniel Radite Elghani",
+      "kelasReal": "XII-3.1"
+    },
+    {
+      "nama": "Adzra Mahya Aqilah",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Ahmad Rafi",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Ahmad Rifat Arlandy",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Akbar Agung Nugroho Adi Kusumo",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Amira Syarafana Effendi",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Avano Baldera",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Daffa Putra Alvian Nawwaf",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Haekal Rifat",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Hatta Danadyaksa Tumbelaka",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Kiera Qineta Rahman",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Letisya Alifia Ramadhani",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Malikha Adya Prasetyo",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Muhamad Haq'ul Gunawan",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Muhammad Sulthon Banyuadji",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Nadine Nuria Nafyarizki",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Nahda Fairuz Rahmadani Purba",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Naira Falisha Salsabila",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Nayaka Abyan Alvaro",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Putri Titian",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Radhityo Althafsyah Putra",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Raffa Alzam Anaqi",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Ratu Cahya Harani Vega",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Reizky Prayata Wijaya",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Sky Marthin Immanuel Lekatompessy",
+      "kelasReal": "XII-3.2"
+    },
+    {
+      "nama": "Ahmad Arvin Suhardi",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Albert Christian Nov Ronaldo Sinurat",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Anjani Nur’aini Ayuningtyas",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Devina Fahrani",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Ekal Prakasa",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Fathur Muhammad Arie Banu",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Gendhis Maila Hana",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Jihad Akbar Alghifari Mahmud",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Kaffka Akia Maralangit",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Kirario Aprilian Akmal",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Mochammad Dzubyan Fadillah Syah",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Mochammad Ghamel Nidal Pasaribu",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Mohammad Romizah Putra",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Muhammad Ridho Rizqi Ramdhani",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Muhammad Rizki Widjayana",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Naira Kinanti",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Nikeisha Nabilah Putri Titto",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Radithya Anggara Sahid",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Ropasya Alexa Bimantara",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Salwa Al Rahma",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Zahra Mutia Rahman",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Zhafran Almer Syukria",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Zulfan Darris",
+      "kelasReal": "XII-3.3"
+    },
+    {
+      "nama": "Adisha Ineztasya",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Agung Rudityo Dirgantoro",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Almaura Michaylla Revana Husain",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Almer Athillah Putra Lamara",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Aluna Zahra",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Ameera Maulana Putri",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Anindya Shafira",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Antariksa Ardyansyah",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Areta Sahlarisa Dhatin",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Ataya Arkana Nasution",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Davina Damayanti",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Davsen Glen Elbert Sugeng",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Ellya Azalyaranee Tatyanna",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Gendis Intana Fitriaji",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Hezel Muhammad Arka",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Josefina Alberta Ryraputri Manurung",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Kayla Akila Viani",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Kevin Sagea Adiputro",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Keyra Gendhis Putri Widiatmoko",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Laqueena Eleanora Mandagi",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Muhammad Al Fathir Widarto",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Muhammad Haikal Khandias",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Muhammad Maulana Ibrahim Pane",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Nadhifa Alfaiza",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Nayla Kinantria Gunadi",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Nazhiefa Haura",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Qireyna Brilliant Putri Ridwan",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Radinka Dahayu Nurazizah",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Rayhana Felicia Windana",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Tasniim Rifky Al-Jabri",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Tazkia Mardha Kamila Wibowo",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Vania Raisa Widodo",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Vontricia Trixie Veasna",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Zahraya Kirana Putrysidi",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Zheinna Zeinth",
+      "kelasReal": "XII-4.1"
+    },
+    {
+      "nama": "Adinda Syafira",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Al-Insyirah Bahri",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Arkanawira Putra",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Athaya Noela Tutuko",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Carissa Fairuuz Pradiansyah",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Gavin Nayaka Ardiansyah Poetrantara",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Kaisya Anggun Kirani",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Kalea Diamante Muchtar",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Keisha Putri Ramadhani",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Kevin Railey",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Kevin Rallyan",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Khaleeqa Azalea",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Kirana Sekar Febryani",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Laksamana Gilang Arung Samudera",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Maheswari Dahayu Cetta",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Mareno Attala Rafif",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Maulidah Aidina",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Muhammad Azka Narakusumah",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Muhammad Haafizh Ramadhan",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Muhammad Mikail Rudhi",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Muriel Lyra Chandra",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Nadjareisya Putri Risika",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Nafalia Altafunisa",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Nafilah Nida Kayana",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Najla Putri Ardina",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Nikeisha Vivia Anindita",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "R. Narendra Fico Arghana",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Raffi Ramadhan",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Raina Svetlana Rifianto",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Saskia Qorin Syakirah",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Zainadine Zidane",
+      "kelasReal": "XII-4.2"
+    },
+    {
+      "nama": "Angga Surya Pamungkas",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Anton Setiawan",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Arsyavin Rafa Kusuma",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Aurelia Rizka Aryanti",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Aysha Althafa",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Azalia Meggie Aziz",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Bilqis Kusuma Wardani",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Chantika Roswandi Putri",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Cora Yoshe Diantha",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Dayu Beatrice Nainggolan",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Fara Almira Salsabila",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Farrel Adha Firsyahdi",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Hariz Abdul Azis",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Jehan Naira Kayasha",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Jesslyn Kalyca Putri Prasetyo",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Jordiano Johansyah",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Kayla Kamalati Yusuf",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Keisha Anatayya Nabila",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Khairuni Ghina Athifa",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Kiara Khalilah Aisyah Hardono",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Luh Putu Sierra Quinn Setiawan",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Marvel Al-Gifari Nafai",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Mazaya Aqila Hazima",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Muhammad Andhika Akbar",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Raditya Panji Mukti",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Raeesa Safa Salsabila",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Raihan Ananda Putra",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Rayidhiyas Afzal Pramudia",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Reiji Jilani Hatma",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Sheila Nur Najmi",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Soca Alifia Muftie",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Tamara Falisha",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Wisnu Aji Setyo Budi",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Yunantio Adipraja",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Zahra Almaghfira Arti Rosyidi",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Zindaghi Kelana Cakrawala",
+      "kelasReal": "XII-4.3"
+    },
+    {
+      "nama": "Zoya Qonita Al Mahesa",
+      "kelasReal": "XII-4.3"
+    }
+  ],
+  "relocations": [
+    {
+      "nama": "Zarathustra Hans Christian Biller Noor Harahap",
+      "dariKelas": "X-1",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zafira Azzahra",
+      "dariKelas": "X-1",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zhafira Putri Rizal",
+      "dariKelas": "X-2",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zhafira Kansa Pranoto",
+      "dariKelas": "X-3",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zelia Putri Jeranda",
+      "dariKelas": "X-4",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Sulthan Kynan Radiansah",
+      "dariKelas": "X-6",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zidane Putra Pratama",
+      "dariKelas": "X-6",
+      "keKelas": "X-9",
+      "keterangan": "Penyesuaian kuota X-9"
+    },
+    {
+      "nama": "Zaila Cinde Jabulani",
+      "dariKelas": "X-7",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Vega Amelia",
+      "dariKelas": "X-8",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "William Gonzalves Siray",
+      "dariKelas": "X-9",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zahwa Erina Mahabba",
+      "dariKelas": "X-9",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zainab",
+      "dariKelas": "X-10",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Zharifah Azalia Anintya",
+      "dariKelas": "X-10",
+      "keKelas": "X-11",
+      "keterangan": "Pindah ke X-11"
+    },
+    {
+      "nama": "Muhammad Athallah Harlyansyah",
+      "dariKelas": "XI-2.2",
+      "keKelas": "X-11",
+      "keterangan": "Siswa Nyangkut"
+    },
+    {
+      "nama": "Habibi Nuril Zulkarnain",
+      "dariKelas": "XI-3.1",
+      "keKelas": "X-11",
+      "keterangan": "Siswa Nyangkut"
+    },
+    {
+      "nama": "Fadlan Farizi Ichsan",
+      "dariKelas": "XI-3.2",
+      "keKelas": "X-11",
+      "keterangan": "Siswa Nyangkut"
+    },
+    {
+      "nama": "Raditya Bramantyo Hadi",
+      "dariKelas": "XI-4.1",
+      "keKelas": "X-11",
+      "keterangan": "Siswa Nyangkut"
+    },
+    {
+      "nama": "Dafazka Fadillah Timothy T.",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Demitria Adjani Nugraha",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Denara Zalya Azzam",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Dylan Renville Rizanul",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Dzakiyah Talita Sakhi",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Gelsey El Medina Iswandi",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.3",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Ghaisan Nimo Permana",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.3",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Gusti Ayu Arum Larasati",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-1.3",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Karan Narendra Pratidhina",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Kayla Adelia Yasmin",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Maryam Salma Hana",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Maulana Arkan Ghany Prakoso",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Muhamad Adly Syabsyah",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Muhammad Tegar Ramadhan S.",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Queens Shyakira Nantampuk E.U.",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Raffasya Nararya Mulholland",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Rainisha Aneila Jatmika",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Rasya Ardian Prananda",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Agqhtara Alqiadynata",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Alexa Najwa Yunus",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Alifqy Haidar Dwibowo",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Almira Ghina Shafiyah",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Alya Danish Wibisono",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Alycia Puan Ramadhan",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Arghani Rasyad Mufti",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Azka Siddiq Sakti",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Azzahra Naila Khairunnisa",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Baihaqi Ramadhan Ananda W.",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Bryanna Soeratman",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Tahara Aurora Haridsah",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Afdul Togu Simarmata",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-2.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Shabrina Aussie Gabriella",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Syarifah Almira Syalwa",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Reqisha Amanta Putri",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Yujiro Nafhah Pradiesha",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Reigo Navetama Andriansyah",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Ruppa Puja Satria Umartono",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Kayra Ismi Triludya",
+      "dariKelas": "XI-4.2",
+      "keKelas": "XI-4.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Aiesha Kirana Wisnu",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Akmal Athallah Fajar",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Alia Fathimah Ohoimas",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Allysa Kirana Wibowo",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.1",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Andhika Kusuma Jenar",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Arfarikza Emeraldy Hartono",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Aurelia Queensha Simanjuntak",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Ben Mario Khalfani",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Binar Jawzaa Fadhlillah",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Chayyira Noer Azahra",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Dhirgham Omar Rashad",
+      "dariKelas": "XI-4.1",
+      "keKelas": "XI-3.2",
+      "keterangan": "Penyesuaian Rombel XI"
+    },
+    {
+      "nama": "Nabila Kalyani Hapsari",
+      "dariKelas": "XII-1.1",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Nadin Azalia Wibowo",
+      "dariKelas": "XII-1.1",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Abbygail Shelma Chrystaline",
+      "dariKelas": "XII-1.2",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Achmad Haryawan Ramadhan",
+      "dariKelas": "XII-1.3",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Ajeng Vidya Aretha",
+      "dariKelas": "XII-1.3",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Alfarezel Rizqi Hermawan",
+      "dariKelas": "XII-1.3",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Almaghfirah Ayska Qonita",
+      "dariKelas": "XII-1.3",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Adara Kalila Wicaksono",
+      "dariKelas": "XII-2.1",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Adhitya Rasya Putra Hartanto",
+      "dariKelas": "XII-2.1",
+      "keKelas": "XII-3.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Aidil Hadi Fitrian",
+      "dariKelas": "XII-2.1",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Afifah Keysa Divananda",
+      "dariKelas": "XII-2.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Ali Hadi",
+      "dariKelas": "XII-2.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Jehan Naira Kayasha",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Jesslyn Kalyca Putri Prasetyo",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Jordiano Johansyah",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Kayla Kamalati Yusuf",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Keisha Anatayya Nabila",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Kiara Khalilah Aisyah Hardono",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Luh Putu Sierra Quinn Setiawan",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Marvel Al-Gifari Nafai",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Mazaya Aqila Hazima",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Muhammad Andhika Akbar",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Raditya Panji Mukti",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Raeesa Safa Salsabila",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Raihan Ananda Putra",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Rayidhiyas Afzal Pramudia",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Reiji Jilani Hatma",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Sheila Nur Najmi",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Soca Alifia Muftie",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Tamara Falisha",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-3.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Wisnu Aji Setyo Budi",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-4.1",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Yunantio Adipraja",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-4.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Zahra Almaghfira Arti Rosyidi",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-4.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Zindaghi Kelana Cakrawala",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-4.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Zoya Qonita Al Mahesa",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-4.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Khairuni Ghina Athifa",
+      "dariKelas": "XII-4.3",
+      "keKelas": "XII-4.2",
+      "keterangan": "Penyesuaian Rombel XII"
+    },
+    {
+      "nama": "Alvan Bradley Halim",
+      "dariKelas": "XII-2.3",
+      "keKelas": "XII-4.3",
+      "keterangan": "Penyesuaian Rombel XII"
+    }
+  ],
+  "matrix": [
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Matematika Wajib",
+      "guru": "Suci Sukmawati",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Ekonomi",
+      "guru": "Ika Marsetyassari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Seni Tari",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Matematika Wajib",
+      "guru": "Suci Sukmawati",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Ekonomi",
+      "guru": "Ika Marsetyassari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Seni Tari",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Matematika Wajib",
+      "guru": "Suci Sukmawati",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Seni Tari",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-3",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Matematika Wajib",
+      "guru": "Suci Sukmawati",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-4",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Matematika Wajib",
+      "guru": "Suci Sukmawati",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-5",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-6",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-7",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Mohammad Ramdani Anggi Saputra",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Sejarah",
+      "guru": "Khoirunnisa Zakiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Informatika",
+      "guru": "Abul Kchair",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-8",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Mohammad Ramdani Anggi Saputra",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Informatika",
+      "guru": "Abul Kchair",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-9",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Mohammad Ramdani Anggi Saputra",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Ekonomi",
+      "guru": "Desita Hayatunnazah",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Informatika",
+      "guru": "Abul Kchair",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Bahasa Perancis",
+      "guru": "Dara Aulia Ruhiyat",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-10",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Irsal",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Rizki Firmansyah",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Matematika Wajib",
+      "guru": "Suci Sukmawati",
+      "jam": 4
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Biologi",
+      "guru": "Ajeng Budi Anggreiny",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Fisika",
+      "guru": "Triman",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Kimia",
+      "guru": "Nurmala Sari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Sejarah",
+      "guru": "Achmad Sofiyan",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Ekonomi",
+      "guru": "Ika Marsetyassari",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "PJOK",
+      "guru": "Putri Zahrina",
+      "jam": 3
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Bahasa Perancis",
+      "guru": "Dara Aulia Ruhiyat",
+      "jam": 2
+    },
+    {
+      "tingkat": "X",
+      "kelas": "X-11",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Biologi",
+      "guru": "Riska Purnamasari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Fisika",
+      "guru": "Febry Aryanto",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Informatika",
+      "guru": "Abul Kchair",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.1",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Ismiatin Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Biologi",
+      "guru": "Riska Purnamasari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Fisika",
+      "guru": "Febry Aryanto",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Informatika",
+      "guru": "Abul Kchair",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.2",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Ismiatin Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Biologi",
+      "guru": "Riska Purnamasari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Fisika",
+      "guru": "Febry Aryanto",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Informatika",
+      "guru": "Febry Aryanto",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-1.3",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Ismiatin Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Mohammad Ramdani Anggi Saputra",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Biologi",
+      "guru": "Riska Purnamasari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Fisika",
+      "guru": "Febry Aryanto",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Kimia",
+      "guru": "Mazidah Naim",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.1",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Ismiatin Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Nurul Luthfa",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Mohammad Ramdani Anggi Saputra",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Biologi",
+      "guru": "Riska Purnamasari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Fisika",
+      "guru": "Febry Aryanto",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Kimia",
+      "guru": "Mazidah Naim",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-2.2",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Ismiatin Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Mohammad Ramdani Anggi Saputra",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Ekonomi",
+      "guru": "Ika Marsetyassari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.1",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Noor Wijayanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Bahasa Perancis",
+      "guru": "Kevin Al Khairi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Ekonomi",
+      "guru": "Ika Marsetyassari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Geografi",
+      "guru": "Nur Syamsi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-3.2",
+      "mapel": "Sosiologi",
+      "guru": "Marissa Hermawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Sejarah",
+      "guru": "Suryaneti",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Seni Musik",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Evi Ayu Pandari",
+      "jam": 3
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Wisnu Wibowo",
+      "jam": 1
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Noor Wijayanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Bahasa Perancis",
+      "guru": "Siti Khaerunnisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Ekonomi",
+      "guru": "Ika Marsetyassari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Sejarah Tingkat Lanjut",
+      "guru": "Achmad Sofiyan",
+      "jam": 5
+    },
+    {
+      "tingkat": "XI",
+      "kelas": "XI-4.1",
+      "mapel": "Sosiologi",
+      "guru": "Fasya Prayunindia",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Maya Novita Sari",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Seni Budaya",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Windi Tri Novita",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Fisika",
+      "guru": "Muhammad Panji Ramadhan Narang",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Kimia",
+      "guru": "Apriliana Kartika Jani",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Biologi",
+      "guru": "Diar Kusumawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Siti Hilallia Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.1",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Seni Budaya",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Windi Tri Novita",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Fisika",
+      "guru": "Muhammad Panji Ramadhan Narang",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Kimia",
+      "guru": "Apriliana Kartika Jani",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Biologi",
+      "guru": "Diar Kusumawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Siti Hilallia Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.2",
+      "mapel": "Informatika",
+      "guru": "Syafiq Fuadi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Sarah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Matematika Wajib",
+      "guru": "Ismiatin Nisa",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Seni Budaya",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Windi Tri Novita",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Fisika",
+      "guru": "Muhammad Panji Ramadhan Narang",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Kimia",
+      "guru": "Apriliana Kartika Jani",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Biologi",
+      "guru": "Diar Kusumawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Siti Hilallia Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-1.3",
+      "mapel": "Informatika",
+      "guru": "Abul Kchair",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Deby Kusuma Wardani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Seni Budaya",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Windi Tri Novita",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Fisika",
+      "guru": "Muhammad Panji Ramadhan Narang",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Kimia",
+      "guru": "Apriliana Kartika Jani",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Biologi",
+      "guru": "Diar Kusumawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Siti Hilallia Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.1",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Wahzun Agus Susilowati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Sri Wahyuni",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "PJOK",
+      "guru": "Suryo Agung Widjaksono",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Seni Budaya",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Windi Tri Novita",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Fisika",
+      "guru": "Muhammad Panji Ramadhan Narang",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Kimia",
+      "guru": "Apriliana Kartika Jani",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Biologi",
+      "guru": "Diar Kusumawati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Siti Hilallia Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.2",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Wahzun Agus Susilowati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Matematika Wajib",
+      "guru": "Racheliana Gani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Seni Budaya",
+      "guru": "Annastasyah Christine",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Windi Tri Novita",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Fisika",
+      "guru": "Muhammad Panji Ramadhan Narang",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Kimia",
+      "guru": "Apriliana Kartika Jani",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Biologi",
+      "guru": "Riska Purnamasari",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Matematika Tingkat Lanjut",
+      "guru": "Ismiatin Nisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-2.3",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Noor Wijayanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Racheliana Gani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Ekonomi",
+      "guru": "Ade Renny Sri Fathatun Nida",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Noor Wijayanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.1",
+      "mapel": "Bahasa Perancis",
+      "guru": "Dara Aulia Ruhiyat",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Racheliana Gani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Ekonomi",
+      "guru": "Ade Renny Sri Fathatun Nida",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Noor Wijayanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.2",
+      "mapel": "Bahasa Perancis",
+      "guru": "Dara Aulia Ruhiyat",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Matematika Wajib",
+      "guru": "Racheliana Gani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Geografi",
+      "guru": "Kusriyanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Ekonomi",
+      "guru": "Ade Renny Sri Fathatun Nida",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Sosiologi",
+      "guru": "Kharina Dian Pratiwi",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Noor Wijayanti",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-3.3",
+      "mapel": "Bahasa Perancis",
+      "guru": "Siti Khaerunnisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Matematika Wajib",
+      "guru": "Racheliana Gani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Sosiologi",
+      "guru": "Fasya Prayunindia",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Sejarah Tingkat Lanjut",
+      "guru": "Achmad Sofiyan",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Ekonomi",
+      "guru": "Ade Renny Sri Fathatun Nida",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Wahzun Agus Susilowati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.1",
+      "mapel": "Bahasa Perancis",
+      "guru": "Siti Khaerunnisa",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Mariyah Qibthiyah",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Matematika Wajib",
+      "guru": "Racheliana Gani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Sulistyowati",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Sosiologi",
+      "guru": "Fasya Prayunindia",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Sejarah Tingkat Lanjut",
+      "guru": "Achmad Sofiyan",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Ekonomi",
+      "guru": "Ade Renny Sri Fathatun Nida",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Wahzun Agus Susilowati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.2",
+      "mapel": "Bahasa Perancis",
+      "guru": "Dara Aulia Ruhiyat",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Pendidikan Agama Islam",
+      "guru": "Siti Maria Ulfa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Pendidikan Pancasila",
+      "guru": "Rachmawati",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Bahasa Indonesia",
+      "guru": "Irda Andayani",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Bahasa Inggris Cambridge",
+      "guru": "Siti Khaerunnisa",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Matematika Wajib",
+      "guru": "Taruna",
+      "jam": 4
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Sejarah",
+      "guru": "Misi Rayuni Anda",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "PJOK",
+      "guru": "Nugroho Hadi Saputro",
+      "jam": 3
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Seni Budaya",
+      "guru": "Silvi Hildayara",
+      "jam": 2
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Bimbingan Konseling",
+      "guru": "Prayuda Utama",
+      "jam": 1
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Sosiologi",
+      "guru": "Fasya Prayunindia",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Sejarah Tingkat Lanjut",
+      "guru": "Achmad Sofiyan",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Ekonomi",
+      "guru": "Ade Renny Sri Fathatun Nida",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Bahasa Inggris Tingkat Lanjut",
+      "guru": "Wahzun Agus Susilowati",
+      "jam": 5
+    },
+    {
+      "tingkat": "XII",
+      "kelas": "XII-4.3",
+      "mapel": "Bahasa Perancis",
+      "guru": "Dara Aulia Ruhiyat",
+      "jam": 5
+    }
+  ]
+}

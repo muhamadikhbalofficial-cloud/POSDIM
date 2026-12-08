@@ -1,0 +1,1176 @@
+# MASTER PROMPT PEMBARUAN, PENYEMPURNAAN, DAN SINKRONISASI SISTEM POSDIM
+
+## PERAN DAN TANGGUNG JAWAB
+
+Bertindaklah sebagai **Senior Full-Stack Developer, Senior System Analyst, Database Engineer, dan Software Quality Assurance Engineer** yang memiliki pengalaman dalam pengembangan sistem pengelolaan data pendidikan, sinkronisasi database, serta perhitungan beban kerja guru.
+
+Saya ingin melakukan pembaruan menyeluruh terhadap sistem:
+
+**POSDIM (Pengelolaan Optimalisasi dan Sinkronisasi Data Jam Mengajar)**
+
+Tugas Anda adalah memeriksa, memahami, memperbaiki, dan mengembangkan sistem POSDIM yang sudah tersedia berdasarkan seluruh ketentuan dan data dalam instruksi ini.
+
+Anda harus bekerja langsung pada kode sumber, struktur database, logika backend, frontend, dan mekanisme penyimpanan data yang sudah ada.
+
+**JANGAN MEMBUAT SISTEM BARU DARI AWAL.**
+
+Pertahankan seluruh fitur lama yang masih berfungsi dan lakukan pembaruan secara terintegrasi.
+
+---
+
+# 1. KETENTUAN UTAMA PELAKSANAAN
+
+Sebelum melakukan perubahan, lakukan pemeriksaan menyeluruh terhadap:
+
+1. Struktur direktori dan seluruh file proyek.
+2. Bahasa pemrograman dan framework yang digunakan.
+3. Struktur database, tabel, relasi, serta kolom.
+4. Mekanisme penyimpanan dan pengambilan data.
+5. Logika perhitungan jam mengajar.
+6. Logika peminjaman dan penerimaan jam.
+7. Sistem autentikasi atau mekanisme akses yang sudah berjalan.
+8. Tampilan dashboard dan halaman detail guru.
+9. Seluruh menu dan fitur yang sudah tersedia.
+10. Hubungan antara data guru, kelas, mata pelajaran, rombel, dan tugas tambahan.
+
+Setelah memahami arsitektur sistem, susun strategi pembaruan yang tidak merusak kompatibilitas fitur lama.
+
+Ketentuan wajib:
+
+- Jangan menghapus data lama yang masih relevan.
+- Jangan mengubah data di luar instruksi tanpa alasan yang jelas.
+- Jangan membuat duplikasi data guru.
+- Jangan membuat transaksi peminjaman yang berdiri sendiri tanpa hubungan dengan guru pemberi dan penerima.
+- Jangan menggabungkan jam Dapodik, jam real, jam pinjaman, dan ekuivalensi tugas tambahan tanpa penjelasan.
+- Jangan melakukan perubahan penempatan rombel Dapodik secara otomatis apabila berpotensi memengaruhi validasi Info GTK.
+- Lakukan backup database sebelum migrasi atau perubahan struktur.
+- Gunakan transaksi database dan mekanisme rollback apabila proses pembaruan gagal.
+
+## KETENTUAN AKSES SISTEM
+
+**JANGAN MEMBUAT FITUR LOGIN GURU BARU.**
+
+Pertahankan mekanisme akses masuk POSDIM sebagaimana kondisi sistem saat ini.
+
+Jangan mengubah halaman awal, sistem akses, maupun mekanisme autentikasi yang sudah berjalan.
+
+Fokus pembaruan adalah pada data, perhitungan, sinkronisasi, informasi, dan fitur pendukung.
+
+---
+
+# 2. PRINSIP SINKRONISASI DATA OTOMATIS
+
+Bagian ini merupakan salah satu prioritas tertinggi dalam pembaruan POSDIM.
+
+Saya tidak ingin sistem hanya menampilkan perubahan berdasarkan data yang dimasukkan secara manual pada masing-masing sheet atau halaman.
+
+**Sistem harus memiliki kemampuan untuk membaca, mencocokkan, dan menyinkronkan seluruh informasi secara otomatis.**
+
+## 2.1 Mekanisme sinkronisasi
+
+Apabila terdapat instruksi perubahan data, sistem harus mampu:
+
+1. Mengidentifikasi guru yang bersangkutan.
+2. Memeriksa data guru dalam database.
+3. Memeriksa data pada seluruh sheet atau komponen tampilan.
+4. Mengidentifikasi informasi yang belum tersedia.
+5. Menambahkan informasi yang belum tercatat.
+6. Memperbarui informasi yang sudah ada tetapi belum sesuai.
+7. Mempertahankan informasi lain yang tidak mengalami perubahan.
+8. Memastikan seluruh halaman menampilkan data yang sama.
+9. Memastikan perhitungan total diperbarui berdasarkan perubahan.
+10. Memastikan tidak ada duplikasi akibat proses sinkronisasi.
+
+## 2.2 Contoh penerapan logika
+
+Contoh:
+
+Saya memberikan instruksi:
+
+"Bu Sarah memiliki Jam Dapodik 27 jam dan Jam Real 27 jam."
+
+Namun, pada sheet atau halaman Bu Sarah belum terdapat keterangan tersebut.
+
+Maka sistem harus mampu:
+
+- Mencari data Bu Sarah.
+- Memeriksa nilai Jam Dapodik.
+- Memeriksa nilai Jam Real.
+- Menambahkan atau memperbarui kedua informasi tersebut.
+- Menampilkan status bahwa Jam Dapodik identik dengan Jam Real.
+- Memperbarui seluruh tampilan yang mengambil data Bu Sarah.
+
+Jangan mengharuskan operator memperbaiki satu per satu sheet secara manual.
+
+## 2.3 Single Source of Truth
+
+Gunakan satu sumber data utama sebagai acuan seluruh sistem.
+
+Jangan menyimpan nilai jam yang sama secara terpisah pada banyak tempat sehingga berpotensi menghasilkan perbedaan.
+
+Seluruh komponen seperti:
+
+- Dashboard.
+- Daftar guru.
+- Detail guru.
+- Rekap jam mengajar.
+- Rekap peminjaman.
+- Rekap tugas tambahan.
+- Laporan.
+- Sheet atau tabel lainnya.
+
+Harus mengambil informasi dari sumber data yang konsisten.
+
+Jika sistem menggunakan spreadsheet, pastikan seluruh sheet memiliki hubungan dan mekanisme sinkronisasi yang benar.
+
+Jika sistem menggunakan database relasional, gunakan relasi dan query yang tepat.
+
+## 2.4 Mekanisme rekonsiliasi otomatis
+
+Buat mekanisme rekonsiliasi yang dapat membandingkan:
+
+- Data Dapodik.
+- Data jam real.
+- Data perubahan rombel.
+- Data mata pelajaran.
+- Data peminjaman.
+- Data penerimaan.
+- Data tugas tambahan.
+- Data ekuivalensi.
+
+Setiap perubahan harus menghasilkan pembaruan pada seluruh komponen yang berkaitan.
+
+Tambahkan mekanisme validasi untuk mendeteksi:
+
+- Data guru yang belum tersinkron.
+- Transaksi yang hanya tercatat pada satu pihak.
+- Perbedaan nilai jam.
+- Kelas yang terhitung ganda.
+- Jam yang tidak memiliki sumber.
+- Tugas tambahan yang belum terhubung.
+- Perhitungan yang tidak sesuai dengan data sumber.
+
+Jika ditemukan ketidaksesuaian, tampilkan sebagai temuan dan jangan memperbaikinya menggunakan asumsi yang tidak terkonfirmasi.
+
+---
+
+# 3. PEMBARUAN DATA GURU DAN JAM MENGAJAR
+
+Seluruh data berikut menjadi acuan pembaruan.
+
+**PENTING:** Bedakan antara Jam Dapodik, Jam Real, Jam Diterima, Jam Dipinjamkan, Jam Hilang, dan Ekuivalensi Tugas Tambahan.
+
+Jangan menjumlahkan seluruh komponen secara otomatis sebelum memastikan bahwa komponen tersebut memang belum termasuk dalam nilai dasarnya.
+
+## 3.1 Achmad Sofiyan
+
+Perbarui informasi sebagai berikut:
+
+- Tambahkan tugas tambahan Wali Kelas XI-1.3 sebesar 2 jam.
+- Tambahkan tugas tambahan Pembina Pramuka Putra sebesar 2 jam.
+- Kedua tugas tambahan tersebut digunakan untuk mencukupi beban mengajar menjadi 24 jam.
+- Tugas tambahan Wakil Kepala Sekolah Bidang Akademik memiliki ekuivalensi 12 jam.
+- Tugas tambahan Wakil Kepala Sekolah Bidang Akademik milik Pak Sofyan dipinjam atau dialihkan untuk membantu mencukupi kekurangan jam Pak Febry.
+
+Tampilkan keterangan secara jelas:
+
+"Tugas tambahan Wakil Kepala Sekolah Bidang Akademik milik Achmad Sofiyan digunakan untuk membantu pemenuhan beban kerja Pak Febry."
+
+Pastikan tidak terjadi perhitungan ganda terhadap ekuivalensi tugas tambahan tersebut.
+
+## 3.2 Guru Bimbingan Konseling (BK)
+
+Ubah mekanisme perhitungan guru BK.
+
+Guru BK tidak dihitung menggunakan jam mengajar mata pelajaran biasa.
+
+Gunakan ketentuan:
+
+**5 rombel = 24 jam ekuivalen.**
+
+Apabila guru BK mengampu minimal 5 rombel, tampilkan status:
+
+"Memenuhi ekuivalensi 24 jam."
+
+Data rombel:
+
+**Prayuda Utama**
+- X-1
+- X-2
+- X-3
+- X-4
+- X-6
+- X-8
+- X-9
+- XII-4.3
+
+Total: 8 rombel.
+
+**Sulistyowati**
+- X-3
+- X-5
+- X-7
+- XI-1.3
+- XII-3.1
+- XII-3.2
+- XII-3.3
+- XII-4.1
+- XII-4.2
+
+Total: 9 rombel.
+
+**Wisnu Wibowo**
+- X-11
+- XI-1.1
+- XI-1.2
+- XI-2.1
+- XI-2.2
+- XI-3.1
+- XI-3.2
+- XI-4.1
+
+Total: 8 rombel.
+
+**Windi Tri Novita**
+- XII-1.1
+- XII-1.2
+- XII-1.3
+- XII-2.1
+- XII-2.2
+- XII-2.3
+
+Total: 6 rombel.
+
+Tampilkan jumlah rombel, daftar kelas, dan ekuivalensi jam secara terpisah.
+
+Gunakan formula konversi yang konsisten. Jika menggunakan perhitungan proporsional, 1 rombel setara 4,8 jam. Namun, status pemenuhan tetap berdasarkan ambang minimal 5 rombel.
+
+Jangan menerapkan logika jam mata pelajaran reguler kepada guru BK.
+
+## 3.3 Siti Khaerunnisa
+
+Perbarui transaksi penerimaan jam:
+
+Dari Pak Kevin:
+- XI-4.1 = 5 jam.
+
+Dari Bu Dara:
+- XII-3.3 = 5 jam.
+- XII-4.1 = 5 jam.
+- XII-4.2 = 5 jam.
+
+Tugas tambahan:
+- Wakil Kepala Sekolah Bidang Humas = 12 jam.
+
+Tampilkan secara terpisah:
+- Jam Dapodik.
+- Jam Real.
+- Jam Diterima dari Pak Kevin.
+- Jam Diterima dari Bu Dara.
+- Tugas Tambahan.
+- Total perhitungan.
+
+Jam Dapodik Bu Siti Khaerunnisa sudah tercatat pada sistem saat ini. Jangan membuat data baru yang menggandakan data tersebut.
+
+## 3.4 Ibu Irda
+
+- Jam Dapodik: 28 jam.
+
+Pastikan informasi tersinkron ke seluruh tampilan.
+
+## 3.5 Pak Triman
+
+- Jam Dapodik: 33 jam.
+- Jam Real: 30 jam.
+- Selisih: 3 jam.
+- Tambahan 3 jam berasal dari kelas baru X-11.
+
+Tampilkan penjelasan bahwa Jam Dapodik lebih besar 3 jam karena tambahan alokasi kelas baru X-11.
+
+## 3.6 Suryaneti
+
+- Jam Dapodik: 22 jam.
+- Kehilangan 2 jam akibat penghapusan kelas XI-4.2.
+- Tugas tambahan Wali Kelas XI-2.1 = 2 jam.
+- Total setelah tugas tambahan = 24 jam.
+
+Pastikan jam yang hilang dan ekuivalensi tugas tambahan ditampilkan secara terpisah.
+
+## 3.7 Sri Wahyuni
+
+- Jam Dapodik: 32 jam.
+- Jam Real: 36 jam.
+- Selisih: 4 jam.
+- Kehilangan 4 jam akibat penghapusan kelas XI-4.2.
+- Tugas tambahan Wali Kelas XII-2.2 = 2 jam.
+
+**Koreksi penting:** Jam yang hilang dari XI-4.2 adalah 4 jam, bukan 2 jam.
+
+Jangan mengubahnya kembali menjadi 2 jam.
+
+## 3.8 Ibu Ika
+
+- Jam Dapodik: 24 jam.
+- Kehilangan 2 jam akibat penghapusan kelas XI-4.2.
+- Tugas tambahan Wali Kelas XI-4.1 = 2 jam.
+
+Tampilkan komponen secara terpisah.
+
+## 3.9 Ibu Wahzun
+
+- Jam Dapodik: 25 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.10 Ibu Misi
+
+- Jam Dapodik: 24 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.11 Ibu Marissa
+
+- Jam Dapodik: 36 jam.
+- Menerima 5 jam dari Bu Fasya pada kelas XI-4.1.
+- Mendapatkan tambahan 3 jam dari kelas baru X-11.
+
+Tampilkan sumber masing-masing tambahan secara terpisah.
+
+Jangan menghitung tambahan tersebut dua kali apabila sudah tercakup dalam nilai dasar Jam Dapodik.
+
+## 3.12 Ibu Ajeng
+
+- Jam Dapodik: 33 jam.
+- Mendapatkan tambahan 3 jam dari kelas baru X-11.
+
+## 3.13 Dara Aulia Ruhiyat
+
+- Jam Dapodik: 17 jam.
+- Jam Real: 30 jam.
+
+Menerima jam dari Pak Kevin:
+- X-10 = 2 jam.
+
+Meminjamkan jam kepada Siti Khaerunnisa:
+- XII-3.3 = 5 jam.
+- XII-4.1 = 5 jam.
+- XII-4.2 = 5 jam.
+
+Total jam yang dipinjamkan: 15 jam.
+
+Tampilkan seluruh transaksi secara terpisah dan saling terhubung.
+
+Jangan menganggap jam yang dipinjamkan sebagai jam yang hilang secara permanen.
+
+## 3.14 Nurmala
+
+- Jam Dapodik: 33 jam.
+- Tambahan 3 jam berasal dari kelas baru X-11.
+
+## 3.15 Nur Syamsi
+
+- Jam Dapodik: 31 jam.
+- Tambahan 3 jam berasal dari kelas baru X-11.
+
+## 3.16 Siti Maria Ulfa
+
+- Jam Dapodik: 30 jam.
+- Kehilangan 3 jam akibat penghapusan kelas XI-4.2.
+
+## 3.17 Mariyah Qibthiyah
+
+- Jam Dapodik: 30 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.18 Rizki Firmansyah
+
+- Jam Dapodik: 32 jam.
+- Tambahan 4 jam berasal dari kelas baru X-11.
+
+## 3.19 Nurul Luthfa
+
+- Jam Dapodik: 32 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.20 Pak Syafiq
+
+- Jam Dapodik: 26 jam.
+- Jam Real: 29 jam.
+- Selisih: 3 jam.
+- Tambahan 3 jam berasal dari kelas baru X-11.
+- Meminjamkan 2 jam kepada Pak Febry.
+
+**Koreksi penting:** Jam yang dipinjamkan kepada Pak Febry hanya 2 jam, bukan 5 jam.
+
+Tampilkan selisih 3 jam dari X-11 secara terpisah dari transaksi peminjaman.
+
+## 3.21 Khoirunnisa Zakiyah
+
+- Jam Dapodik: 24 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.22 Irsal
+
+- Jam Dapodik: 33 jam.
+- Jam Dapodik identik dengan Jam Real.
+- Tambahan 3 jam berasal dari kelas baru X-11.
+
+Pastikan keterangan Jam Dapodik identik dengan Jam Real tetap ditampilkan.
+
+Jangan menganggap tambahan X-11 sebagai penambahan baru di luar nilai dasar apabila sudah tercakup dalam 33 jam.
+
+## 3.23 Nugroho Hadi Saputro
+
+- Jam Dapodik: 27 jam.
+- Kelas XII-1.3 merupakan jam asli milik Pak Nugroho.
+- Tidak ada transaksi penerimaan jam dari Pak Suryo untuk kelas XII-1.3.
+
+Meminjamkan jam kepada Pak Suryo:
+- XII-2.1 = 3 jam.
+
+**Koreksi penting:** Hapus kesalahan pencatatan yang menganggap XII-1.3 sebagai jam pemberian Pak Suryo.
+
+Tampilkan transaksi peminjaman kepada Pak Suryo secara terpisah.
+
+## 3.24 Desita
+
+- Jam Dapodik: 24 jam.
+- Meminjamkan jam kepada Ibu Ade Renny:
+  - XII-3.1 = 5 jam.
+
+## 3.25 Pak Panji
+
+- Jam Dapodik: 30 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.26 Pak Kevin
+
+- Jam Dapodik: 38 jam.
+
+Meminjamkan jam kepada Siti Khaerunnisa:
+- XI-4.1 = 5 jam.
+
+Meminjamkan jam kepada Ibu Dara:
+- X-10 = 2 jam.
+
+Menerima jam dari kelas XI-1.2:
+- XI-1.2 = 5 jam.
+
+Tugas tambahan:
+- Kepala Perpustakaan = 12 jam.
+
+Pastikan seluruh transaksi memiliki sumber, penerima, dan kelas yang benar.
+
+## 3.27 Bu Kharina
+
+- Jam Dapodik: 27 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.28 Bu Suci
+
+- Jam Dapodik: 28 jam.
+- Tambahan 4 jam berasal dari kelas baru X-11.
+
+## 3.29 Bu Silvi
+
+- Jam Dapodik: 34 jam.
+- Tambahan 2 jam berasal dari kelas baru X-11.
+
+## 3.30 Bu Anna
+
+- Jam Dapodik: 28 jam.
+- Kehilangan 2 jam akibat penghapusan kelas XI-4.2.
+
+## 3.31 Bu April
+
+- Jam Dapodik: 30 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+## 3.32 Bu Mazidah
+
+- Jam Dapodik: 15 jam.
+- Mengalami perubahan alokasi mata pelajaran akibat perubahan mata pelajaran pilihan Kimia menjadi Bahasa Perancis.
+
+Kelas yang terdampak:
+- XI-1.1 = 5 jam.
+- XI-1.2 = 5 jam.
+
+Total perubahan alokasi: 10 jam.
+
+Keterangan:
+
+Sebelumnya, kelas tersebut merupakan mata pelajaran pilihan Kimia yang diampu oleh Bu Mazidah. Setelah penyesuaian, mata pelajaran pilihan tersebut berubah menjadi Bahasa Perancis.
+
+Tampilkan perubahan tersebut sebagai riwayat perubahan mata pelajaran dan dampak terhadap alokasi jam Bu Mazidah.
+
+## 3.33 Bu Sarah
+
+- Jam Dapodik: 27 jam.
+- Jam Dapodik identik dengan Jam Real.
+
+Pastikan apabila informasi tersebut belum tercantum pada sheet atau halaman Bu Sarah, sistem dapat menambahkan dan menyinkronkannya secara otomatis.
+
+## 3.34 Bu Fasya
+
+- Jam Dapodik: 15 jam.
+- Jam Real: 25 jam.
+- Selisih: 10 jam.
+
+Rincian perubahan:
+- XI-4.1 = 5 jam, dialihkan kepada Bu Marissa.
+- XI-4.2 = 5 jam, dihapus dari sistem.
+
+Tampilkan kedua perubahan tersebut sebagai rincian rekonsiliasi.
+
+**Koreksi penting:** Batalkan status atau label "Bu Fasya kehilangan 10 jam" sebagai satu kategori kehilangan jam.
+
+Jangan menampilkan kesimpulan bahwa seluruh 10 jam tersebut merupakan jam hilang dengan penyebab yang sama.
+
+Pisahkan:
+1. Jam yang dialihkan kepada guru lain.
+2. Jam dari kelas yang dihapus.
+3. Selisih antara Jam Real dan Jam Dapodik.
+
+Jangan menghitung jam yang dialihkan sebagai jam yang masih dimiliki Bu Fasya.
+
+## 3.35 Bu Hanna
+
+- Jumlah rombel Dapodik: 0 rombel.
+- Jumlah rombel Real: 7 rombel.
+
+Rombel Real:
+- X-1.
+- X-2.
+- X-3.
+- X-4.
+- X-5.
+- X-6.
+- X-7.
+
+Tampilkan sebagai catatan khusus.
+
+Keterangan:
+
+Ketika Bu Hanna berhasil ditarik ke Dapodik, rombel yang sebelumnya diampu sudah mengalami penetapan pada data Dapodik. Oleh karena itu, penempatan rombel tidak dikembalikan secara otomatis kepada Bu Hanna karena dikhawatirkan dapat memengaruhi proses validasi TPG pada Info GTK.
+
+Perhatikan koreksi pembagian berikut:
+
+- X-3: Bu Sulis.
+- X-5: Realnya Bu Hanna, tetapi pada Dapodik tercatat sebagai Bu Sulis.
+- X-7: Bu Sulis.
+- X-1, X-2, X-4, dan X-6: Pertahankan data Pak Yuda apabila memang demikian pada data Dapodik yang tersedia.
+
+Jangan menampilkan Pak Yuda sebagai guru Dapodik X-5.
+
+Jangan mengubah penempatan rombel Dapodik Bu Hanna secara otomatis.
+
+Tampilkan perbedaan data Real dan Dapodik sebagai catatan khusus.
+
+---
+
+# 4. DAFTAR TUGAS TAMBAHAN
+
+Perbarui daftar tugas tambahan:
+
+| Guru | Tugas Tambahan | Ekuivalensi |
+|---|---|---:|
+| Deni Awan | Kepala Sekolah | Sesuai ketentuan yang berlaku |
+| Achmad Sofiyan | Wakil Kepala Sekolah Bidang Akademik | 12 jam |
+| Achmad Sofiyan | Wali Kelas XI-1.3 | 2 jam |
+| Achmad Sofiyan | Pembina Pramuka Putra | 2 jam |
+| Siti Khaerunnisa | Wakil Kepala Sekolah Bidang Humas | 12 jam |
+| Pak Kevin | Kepala Perpustakaan | 12 jam |
+| Bu Dara | Kepala Laboratorium | 12 jam |
+| Suryaneti | Wali Kelas XI-2.1 | 2 jam |
+| Sri Wahyuni | Wali Kelas XII-2.2 | 2 jam |
+| Ibu Ika | Wali Kelas XI-4.1 | 2 jam |
+
+Pastikan tugas tambahan memiliki struktur data tersendiri.
+
+Jangan mencampurkan tugas tambahan dengan jam mengajar reguler.
+
+Tampilkan:
+- Nama tugas tambahan.
+- Nama guru.
+- Nilai ekuivalensi.
+- Status aktif.
+- Keterangan penggunaan atau pengalihan apabila ada.
+
+Khusus tugas tambahan Wakil Kepala Sekolah Bidang Akademik milik Pak Sofyan, pastikan pengalihan kepada Pak Febry tidak menyebabkan ekuivalensi 12 jam dihitung dua kali.
+
+---
+
+# 5. SISTEM PEMINJAMAN DAN PENERIMAAN JAM
+
+Perbaiki sistem transaksi agar seluruh hubungan peminjaman dan penerimaan jam tercatat secara konsisten.
+
+Setiap transaksi minimal memiliki:
+
+- ID transaksi unik.
+- Guru asal.
+- Guru penerima.
+- Kelas atau rombel.
+- Mata pelajaran.
+- Jumlah jam.
+- Tahun pelajaran.
+- Status transaksi.
+- Tanggal perubahan.
+- Keterangan.
+
+Gunakan satu transaksi sebagai sumber data utama.
+
+Ketika guru A meminjamkan jam kepada guru B, sistem harus otomatis:
+
+1. Mencatat transaksi pada profil guru A.
+2. Mencatat transaksi yang sama pada profil guru B.
+3. Menghubungkan kedua informasi melalui ID transaksi yang sama.
+4. Mengurangi atau menandai alokasi guru asal sesuai mekanisme sistem.
+5. Menambahkan atau menandai alokasi guru penerima.
+6. Memperbarui rekapitulasi kedua guru.
+7. Memperbarui dashboard dan laporan.
+
+Jangan membuat dua transaksi terpisah untuk satu peristiwa peminjaman.
+
+## Daftar transaksi yang harus diverifikasi
+
+| Guru Asal | Guru Penerima | Kelas | Jam |
+|---|---|---|---:|
+| Achmad Sofiyan | Pak Febry | Tugas tambahan Wakasek Akademik | 12 jam ekuivalensi |
+| Pak Kevin | Siti Khaerunnisa | XI-4.1 | 5 |
+| Bu Dara | Siti Khaerunnisa | XII-3.3 | 5 |
+| Bu Dara | Siti Khaerunnisa | XII-4.1 | 5 |
+| Bu Dara | Siti Khaerunnisa | XII-4.2 | 5 |
+| Pak Kevin | Bu Dara | X-10 | 2 |
+| Bu Fasya | Bu Marissa | XI-4.1 | 5 |
+| Pak Syafiq | Pak Febry | Mata pelajaran Informatika | 2 |
+| Pak Suryo | Nugroho Hadi Saputro | XII-1.3 | HAPUS: bukan transaksi |
+| Nugroho Hadi Saputro | Pak Suryo | XII-2.1 | 3 |
+| Desita | Ibu Ade Renny | XII-3.1 | 5 |
+| Pak Kevin | Pak Kevin | XI-1.2 | 5 |
+
+Catatan koreksi tabel:
+
+- XII-1.3 merupakan jam asli Pak Nugroho, bukan transaksi Pak Suryo.
+- XI-1.2 yang diterima Pak Kevin harus ditelusuri berdasarkan data sumber yang sudah ada. Jangan menetapkan Pak Kevin sebagai pemberi kepada dirinya sendiri apabila sumber sebenarnya adalah guru lain.
+- Tugas tambahan Wakasek Akademik merupakan pengalihan ekuivalensi, bukan transaksi jam mata pelajaran biasa.
+- Peminjaman Pak Syafiq kepada Pak Febry hanya 2 jam.
+
+Apabila identitas guru asal untuk transaksi XI-1.2 Pak Kevin belum dapat dipastikan, tandai sebagai temuan dan minta konfirmasi.
+
+---
+
+# 6. PEMBARUAN KELAS DAN MATA PELAJARAN
+
+Lakukan penyesuaian terhadap perubahan rombel dan mata pelajaran.
+
+Perhatikan:
+
+1. XI-4.1.
+2. XI-4.2.
+3. XI-1.1.
+4. XI-1.2.
+5. X-11.
+
+Kelas XI-1.1 dan XI-1.2 sebelumnya menggunakan mata pelajaran pilihan Kimia yang diampu Bu Mazidah.
+
+Selanjutnya, mata pelajaran tersebut diubah menjadi mata pelajaran pilihan Bahasa Perancis.
+
+Gunakan istilah yang benar:
+
+**Bahasa Perancis.**
+
+Jangan menggunakan istilah lain atau menganggap perubahan tersebut sebagai kesalahan penginputan.
+
+Catat perubahan mata pelajaran dengan riwayat yang jelas.
+
+Kelas yang sudah dihapus tidak boleh dihitung sebagai alokasi jam aktif.
+
+Kelas yang dialihkan kepada guru lain harus tercatat sebagai transaksi, bukan sebagai kelas yang dihapus.
+
+Kelas X-11 merupakan kelas baru yang menambah alokasi jam bagi sejumlah guru.
+
+Pastikan tambahan X-11 tidak tercatat dua kali apabila sudah masuk dalam nilai Jam Dapodik atau Jam Real.
+
+---
+
+# 7. LOGIKA PERHITUNGAN JAM
+
+Bangun ulang logika perhitungan agar setiap komponen dapat diperiksa dan ditelusuri.
+
+Gunakan pemisahan berikut:
+
+**A. Jam Dapodik**
+
+Jumlah jam yang tercatat pada Dapodik.
+
+**B. Jam Real**
+
+Jumlah jam berdasarkan kondisi pembelajaran atau pembagian mengajar sebenarnya.
+
+**C. Jam Diterima**
+
+Jam yang diterima dari guru lain melalui transaksi peminjaman.
+
+**D. Jam Dipinjamkan**
+
+Jam yang dialihkan kepada guru lain.
+
+**E. Jam Hilang**
+
+Jam yang tidak lagi aktif akibat perubahan atau penghapusan rombel atau mata pelajaran.
+
+**F. Tugas Tambahan**
+
+Tugas tambahan beserta nilai ekuivalensinya.
+
+**G. Jam Total Akhir**
+
+Nilai hasil perhitungan berdasarkan komponen yang relevan.
+
+Jangan menggunakan satu rumus penjumlahan yang sama untuk seluruh guru.
+
+Sistem harus memahami konteks masing-masing data.
+
+Gunakan pendekatan:
+
+Jam Real Bersih = Jam Real Awal - Jam yang Dialihkan - Jam yang Dihapus.
+
+Jam Dapodik harus tetap ditampilkan sebagai nilai tersendiri, bukan ditimpa oleh hasil perhitungan.
+
+Jam Diterima dan Jam Dipinjamkan harus dicatat berdasarkan transaksi yang benar-benar aktif.
+
+Tugas Tambahan dihitung berdasarkan ketentuan ekuivalensi yang berlaku.
+
+Sebelum menghitung total akhir, periksa apakah suatu komponen sudah termasuk dalam nilai dasar.
+
+Jangan sampai:
+- Jam X-11 ditambahkan dua kali.
+- Jam yang dipinjamkan tetap dihitung sebagai milik guru asal.
+- Jam yang diterima dihitung dua kali.
+- Tugas tambahan dihitung sebagai jam reguler.
+- Jam kelas yang dihapus masih masuk perhitungan.
+- Guru BK dihitung menggunakan mekanisme mata pelajaran reguler.
+
+Jika nilai dasar dan komponen perubahan tidak dapat direkonsiliasi secara pasti, tampilkan selisih sebagai temuan.
+
+---
+
+# 8. PEMBARUAN TAMPILAN DAN INFORMASI GURU
+
+Pada halaman detail masing-masing guru, buat tampilan yang terstruktur dan mudah dipahami.
+
+Pisahkan komponen menggunakan kartu, tabel, atau bagian informasi.
+
+Minimal tampilkan:
+
+1. Identitas guru.
+2. Jam Dapodik.
+3. Jam Real.
+4. Jam Diterima.
+5. Jam Dipinjamkan.
+6. Jam Hilang.
+7. Tugas Tambahan.
+8. Ekuivalensi.
+9. Total Jam Akhir.
+10. Selisih Dapodik dan Real.
+11. Catatan khusus.
+
+Gunakan indikator visual yang konsisten:
+
+- Jam Reguler.
+- Jam Diterima.
+- Jam Dipinjamkan.
+- Jam Hilang.
+- Tugas Tambahan.
+- Total Jam Akhir.
+
+Tambahkan status:
+
+- Identik dengan Jam Real.
+- Terdapat selisih.
+- Memenuhi ekuivalensi.
+- Belum memenuhi ekuivalensi.
+- Memiliki transaksi peminjaman.
+- Memiliki perubahan alokasi.
+- Memerlukan verifikasi.
+
+Setiap keterangan harus menjelaskan penyebab perubahan.
+
+Contoh:
+
+"Jam Dapodik: 32 jam."
+
+"Jam Real: 36 jam."
+
+"Selisih: 4 jam."
+
+"Keterangan: Terdapat pengurangan alokasi akibat penghapusan kelas XI-4.2."
+
+Jangan hanya menampilkan angka tanpa penjelasan.
+
+---
+
+# 9. MENU BARU: PANDUAN
+
+Tambahkan menu **Panduan** pada sistem POSDIM.
+
+Menu ini berisi petunjuk penggunaan sistem untuk guru dan operator.
+
+Materi minimal:
+
+### 9.1 Pengenalan POSDIM
+
+Jelaskan bahwa POSDIM merupakan sistem untuk membantu pemantauan, pengelolaan, dan sinkronisasi informasi jam mengajar guru.
+
+### 9.2 Akses Sistem
+
+Jelaskan cara mengakses sistem sesuai mekanisme yang sudah berjalan.
+
+Jangan membuat fitur login guru baru.
+
+### 9.3 Melihat Data Jam Mengajar
+
+Jelaskan cara melihat Jam Dapodik, Jam Real, dan rincian alokasi kelas.
+
+### 9.4 Melihat Transaksi Peminjaman
+
+Jelaskan cara mengetahui jam yang diterima dan dipinjamkan.
+
+### 9.5 Memahami Perbedaan Jam Dapodik dan Jam Real
+
+Jelaskan bahwa kedua data tersebut dapat memiliki perbedaan karena perubahan rombel, perubahan mata pelajaran, atau transaksi peminjaman.
+
+### 9.6 Melihat Tugas Tambahan
+
+Jelaskan cara melihat tugas tambahan dan nilai ekuivalensinya.
+
+### 9.7 Memeriksa Kelas yang Tidak Muncul
+
+Cantumkan catatan berikut secara utuh:
+
+"Apabila terdapat kelas yang seharusnya diampu oleh seorang guru tetapi tidak muncul pada akun guru tersebut, silakan periksa informasi peminjaman jam pada sistem untuk mengetahui kepada siapa kelas tersebut dialihkan. Selanjutnya, login menggunakan akun guru penerima jam untuk melihat kelas yang dimaksud."
+
+Sesuaikan penyebutan akun guru dengan mekanisme akses POSDIM yang sebenarnya. Jangan membuat sistem akun atau login guru baru.
+
+Tambahkan penjelasan:
+
+"Data POSDIM digunakan sebagai sarana pemantauan dan sinkronisasi informasi jam mengajar. Oleh karena itu, pengguna perlu memperhatikan seluruh keterangan yang tersedia pada setiap kelas, termasuk informasi perubahan alokasi dan peminjaman jam."
+
+Gunakan bahasa sederhana, sistematis, dan profesional.
+
+---
+
+# 10. MENU BARU: CATATAN
+
+Tambahkan menu **Catatan** untuk menyampaikan informasi penting mengenai kondisi rombel dan pengelolaan nilai rapor.
+
+Gunakan materi berikut.
+
+## 10.1 Siswa yang Mengalami Relokasi
+
+Siswa yang telah mengalami relokasi kelas memiliki keterbatasan dalam pengelolaan dan pemrosesan nilai rapor.
+
+Nilai rapor siswa tersebut tidak dapat dikelola atau diproses sebagaimana mestinya, termasuk dalam proses penerbitan dokumen rapor melalui aplikasi e-Rapor.
+
+## 10.2 Kelas yang Mengalami Perubahan atau Penghapusan
+
+Beberapa kelas mengalami perubahan struktur mata pelajaran maupun penghapusan rombel, yaitu:
+
+- XI-4.1.
+- XI-4.2.
+- XI-1.1.
+- XI-1.2.
+
+Perubahan tersebut berkaitan dengan penyesuaian mata pelajaran pilihan yang dialihkan menjadi Bahasa Perancis.
+
+Sebelumnya, beberapa kelas menggunakan mata pelajaran pilihan Kimia. Selanjutnya, mata pelajaran tersebut disesuaikan menjadi mata pelajaran pilihan Bahasa Perancis.
+
+Kondisi tersebut menyebabkan perubahan alokasi jam mengajar guru dan berdampak pada data rombel serta perhitungan beban mengajar.
+
+Tambahkan penjelasan:
+
+"Perubahan tersebut merupakan bagian dari penyesuaian data pembelajaran dan struktur rombongan belajar, bukan semata-mata akibat kesalahan penginputan data."
+
+---
+
+# 11. STANDAR BAHASA DAN TATA PENULISAN
+
+Periksa seluruh informasi yang ditampilkan dalam sistem.
+
+Gunakan bahasa Indonesia yang baik dan benar.
+
+Standar:
+
+- Formal.
+- Profesional.
+- Ringkas.
+- Jelas.
+- Tidak ambigu.
+- Konsisten.
+
+Periksa:
+
+1. Nama menu.
+2. Label.
+3. Tombol.
+4. Notifikasi.
+5. Keterangan guru.
+6. Informasi transaksi.
+7. Panduan.
+8. Catatan.
+9. Pesan kesalahan.
+10. Laporan dan rekapitulasi.
+
+Gunakan istilah secara konsisten:
+
+- Jam Dapodik.
+- Jam Real.
+- Jam Mengajar.
+- Jam Diterima.
+- Jam Dipinjamkan.
+- Jam Hilang.
+- Tugas Tambahan.
+- Rombongan Belajar (Rombel).
+- Ekuivalensi Jam.
+
+Jangan menggunakan istilah berbeda untuk komponen yang sama.
+
+---
+
+# 12. PEMBARUAN DATABASE DAN ARSITEKTUR
+
+Periksa apakah struktur database saat ini sudah mendukung seluruh kebutuhan.
+
+Apabila diperlukan, lakukan penyesuaian secara terukur.
+
+Pertimbangkan pemisahan entitas berikut:
+
+1. Data Guru.
+2. Data Rombel.
+3. Data Mata Pelajaran.
+4. Data Jam Dapodik.
+5. Data Jam Real.
+6. Data Transaksi Peminjaman.
+7. Data Tugas Tambahan.
+8. Data Ekuivalensi.
+9. Data Perubahan Rombel.
+10. Data Riwayat Perubahan.
+11. Data Catatan Sistem.
+
+Gunakan foreign key, unique constraint, dan indeks yang relevan.
+
+Pastikan:
+
+- Satu transaksi hanya memiliki satu ID.
+- Relasi guru asal dan penerima valid.
+- Data kelas terhubung dengan rombel.
+- Perubahan data memiliki riwayat.
+- Tidak terjadi duplikasi.
+- Penghapusan data tidak merusak riwayat transaksi.
+- Data lama tetap dapat dibaca.
+- Migrasi dapat dijalankan dengan aman.
+
+Tambahkan audit log untuk mencatat perubahan penting.
+
+Minimal mencakup:
+- Data sebelum perubahan.
+- Data setelah perubahan.
+- Waktu perubahan.
+- Objek yang diubah.
+- Alasan perubahan.
+
+Jangan menyimpan atau mengubah data sensitif yang tidak diperlukan.
+
+---
+
+# 13. VALIDASI DAN PENGUJIAN
+
+Sebelum menyatakan pembaruan selesai, lakukan pengujian menyeluruh.
+
+## 13.1 Pengujian Data
+
+Pastikan seluruh guru yang disebutkan sudah tersedia dan tidak ada nama yang terlewat.
+
+Pastikan tidak ada guru yang tercatat ganda.
+
+## 13.2 Pengujian Transaksi
+
+Pastikan seluruh transaksi memiliki guru asal, guru penerima, kelas, mata pelajaran, dan jumlah jam.
+
+Pastikan transaksi muncul secara konsisten pada kedua profil guru.
+
+## 13.3 Pengujian Perhitungan
+
+Pastikan:
+- Jam Dapodik benar.
+- Jam Real benar.
+- Jam Diterima benar.
+- Jam Dipinjamkan benar.
+- Jam Hilang benar.
+- Tugas Tambahan benar.
+- Ekuivalensi benar.
+- Total akhir tidak mengalami perhitungan ganda.
+
+## 13.4 Pengujian Guru BK
+
+Pastikan perhitungan berdasarkan rombel dan bukan jam mata pelajaran biasa.
+
+Verifikasi seluruh daftar rombel BK.
+
+## 13.5 Pengujian Perubahan Kelas
+
+Pastikan:
+- Kelas yang dihapus tidak lagi dihitung.
+- Mata pelajaran Bahasa Perancis tercatat dengan benar.
+- Perubahan Kimia menjadi Bahasa Perancis memiliki riwayat.
+- X-11 tercatat sebagai kelas baru.
+- Tidak terjadi penghitungan ganda.
+
+## 13.6 Pengujian Tampilan
+
+Periksa:
+- Dashboard.
+- Daftar guru.
+- Detail guru.
+- Detail transaksi.
+- Rekapitulasi.
+- Panduan.
+- Catatan.
+
+Pastikan tampilan responsif pada komputer dan ponsel.
+
+## 13.7 Pengujian Fitur Lama
+
+Lakukan regression testing untuk memastikan seluruh fitur lama tetap berfungsi.
+
+Jangan menyatakan sistem berhasil apabila hanya tampilan yang berubah tetapi perhitungan backend masih salah.
+
+---
+
+# 14. LAPORAN HASIL EKSEKUSI
+
+Setelah pembaruan selesai, buat laporan dengan struktur:
+
+### A. Ringkasan Pembaruan
+
+Jelaskan fitur dan komponen yang berhasil diperbarui.
+
+### B. Pembaruan Data Guru
+
+Tampilkan daftar guru yang diperbarui beserta komponen perubahan.
+
+### C. Hasil Sinkronisasi
+
+Jelaskan data yang berhasil disinkronkan secara otomatis.
+
+### D. Hasil Validasi Perhitungan
+
+Tampilkan hasil pemeriksaan:
+- Jam Dapodik.
+- Jam Real.
+- Jam Diterima.
+- Jam Dipinjamkan.
+- Jam Hilang.
+- Tugas Tambahan.
+- Total Jam Akhir.
+
+### E. Hasil Pengujian
+
+Tampilkan status setiap pengujian dan hasilnya.
+
+### F. Temuan yang Memerlukan Konfirmasi
+
+Cantumkan setiap ketidaksesuaian data yang belum dapat dipastikan.
+
+Jangan menyembunyikan kesalahan atau mengisi data menggunakan asumsi.
+
+### G. Fitur yang Belum Selesai
+
+Jelaskan fitur yang belum dapat diselesaikan beserta alasan teknisnya.
+
+### H. Status Sistem
+
+Sampaikan apakah sistem:
+- Siap digunakan.
+- Siap digunakan dengan catatan.
+- Belum siap digunakan.
+
+Jangan menyatakan siap digunakan sebelum seluruh pengujian kritis berhasil.
+
+---
+
+# 15. KETENTUAN OUTPUT KODE SUMBER
+
+Bagian ini wajib diperhatikan.
+
+Saya tidak hanya membutuhkan penjelasan mengenai perubahan yang dilakukan.
+
+**Saya membutuhkan hasil implementasi berupa kode sumber lengkap dan utuh yang dapat langsung saya salin atau unduh.**
+
+Setelah memeriksa dan memperbarui proyek:
+
+1. Susun seluruh perubahan menjadi satu hasil implementasi yang terintegrasi.
+2. Jangan memberikan potongan kode yang terpisah tanpa konteks.
+3. Jangan menggunakan placeholder seperti "lanjutkan kode sebelumnya".
+4. Jangan menggunakan komentar seperti "kode lainnya tetap sama" sebagai pengganti implementasi.
+5. Jangan menghilangkan fungsi lama yang masih diperlukan.
+6. Sertakan seluruh file yang mengalami perubahan.
+7. Sertakan file baru apabila diperlukan.
+8. Sertakan migrasi database apabila terdapat perubahan struktur.
+9. Sertakan konfigurasi yang diperlukan.
+10. Sertakan petunjuk menjalankan pembaruan.
+11. Pastikan seluruh dependensi dan import tersedia.
+12. Pastikan tidak ada fungsi yang dipanggil tetapi belum didefinisikan.
+
+Apabila proyek terdiri atas banyak file, jangan memaksakan seluruh kode ke dalam satu file jika bertentangan dengan arsitektur aplikasi.
+
+Sebagai gantinya, berikan seluruh file proyek yang sudah diperbarui dalam satu paket ZIP yang lengkap dan dapat diunduh.
+
+Sertakan juga:
+- Struktur direktori akhir.
+- Daftar file yang diubah.
+- Daftar file baru.
+- File migrasi.
+- Petunjuk instalasi.
+- Petunjuk backup dan pemulihan.
+- Petunjuk menjalankan sistem.
+
+Jika memungkinkan, sertakan juga file dokumentasi teknis.
+
+**Jangan hanya memberikan contoh implementasi. Terapkan perubahan langsung pada proyek yang tersedia.**
+
+---
+
+# 16. PRIORITAS AKHIR
+
+Urutan prioritas pekerjaan:
+
+1. Akurasi data guru.
+2. Konsistensi Jam Dapodik dan Jam Real.
+3. Ketepatan transaksi peminjaman dan penerimaan jam.
+4. Sinkronisasi otomatis seluruh sheet, halaman, dan database.
+5. Pencegahan perhitungan ganda.
+6. Ketepatan ekuivalensi tugas tambahan.
+7. Perhitungan khusus guru BK.
+8. Penanganan perubahan rombel dan mata pelajaran.
+9. Transparansi informasi pada profil guru.
+10. Menu Panduan dan Catatan.
+11. Keamanan dan integritas database.
+12. Responsivitas tampilan.
+13. Keberlangsungan seluruh fitur lama.
+
+## INSTRUKSI PENUTUP
+
+Laksanakan pekerjaan secara sistematis.
+
+Jangan langsung mengubah kode sebelum memahami struktur proyek dan sumber data yang digunakan.
+
+Gunakan logika sistem untuk menghubungkan seluruh informasi, bukan sekadar mengganti angka berdasarkan daftar instruksi.
+
+Jika terdapat data yang saling bertentangan, gunakan koreksi dan konfirmasi terbaru sebagai acuan. Jika masih terdapat ketidakjelasan, catat sebagai temuan dan jangan membuat keputusan sendiri.
+
+Pastikan semua perubahan saling terhubung.
+
+Contohnya, ketika data Bu Sarah diperbarui menjadi 27 jam Dapodik dan 27 jam Real, seluruh sheet, halaman detail guru, rekapitulasi, dan dashboard yang berkaitan harus ikut menampilkan data tersebut tanpa perlu diperbaiki satu per satu.
+
+**TARGET AKHIR: POSDIM menjadi sistem pengelolaan dan sinkronisasi jam mengajar yang konsisten, akurat, transparan, saling terhubung, serta dapat dipelihara tanpa menimbulkan ketidaksesuaian data baru.**
+
+Mulai dengan audit proyek, lanjutkan implementasi, lakukan pengujian, kemudian serahkan seluruh hasil kode sumber yang telah diperbarui dalam satu rangkaian hasil kerja yang lengkap dan siap digunakan.

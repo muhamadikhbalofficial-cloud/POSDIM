@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POSDIM | SMAS Angkasa 1 Halim</title>
+    <meta name="description" content="Sistem Pengelolaan, Optimalisasi, dan Sinkronisasi Data Jam Mengajar Guru serta Posisi Rombongan Belajar SMAS Angkasa 1 Halim Perdanakusuma." />
+    <meta property="og:title" content="POSDIM | SMAS Angkasa 1 Halim" />
+    <meta property="og:description" content="Sistem Pengelolaan, Optimalisasi, dan Sinkronisasi Data Jam Mengajar Guru serta Posisi Rombongan Belajar SMAS Angkasa 1 Halim Perdanakusuma." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <script>
+      try {
+        var m = localStorage.getItem('posdim_theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = m;
+        if (m === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
